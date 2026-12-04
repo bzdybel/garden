@@ -1,8 +1,6 @@
 ---
 import '../styles/global.css';
-import fontLatin from '@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2?url';
-import fontLatinExt from '@fontsource-variable/figtree/files/figtree-latin-ext-wght-normal.woff2?url';
-import serifLatin from '@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url';
+import { Font } from 'astro:assets';
 import Seo, { type Props as SeoProps } from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -28,9 +26,10 @@ const jsonLd = graph(businessSchema(), websiteSchema(), ...(allCrumbs.length ? [
     <meta charset="utf-8" />
     <script is:inline>document.documentElement.classList.add('js')</script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="preload" href={fontLatin} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={fontLatinExt} as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href={serifLatin} as="font" type="font/woff2" crossorigin />
+    <!-- Preload wszystkich 6 plików jest celowy (pomiar Lighthouse 2026-12): bez preloadu kursywy
+         H1 w hero zmienia łamanie przy podmianie fontu (CLS 0,38), bez preloadów CLS wraca też na podstronach -->
+    <Font cssVariable="--font-figtree" preload />
+    <Font cssVariable="--font-instrument-serif" preload />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />

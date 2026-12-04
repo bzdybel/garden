@@ -1,12 +1,14 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/figtree';
-@import '@fontsource/instrument-serif/400.css';
-@import '@fontsource/instrument-serif/400-italic.css';
+
+/* Fonty ładuje Astro Fonts API (astro.config.mjs → fonts, <Font> w BaseLayout).
+   Zmienne zawierają też fonty zastępcze o dopasowanych metrykach. */
+@theme inline {
+  --font-sans: var(--font-figtree);
+  /* Nagłówki: elegancki szeryf, treść: geometryczny bezszeryfowy */
+  --font-display: var(--font-instrument-serif);
+}
 
 @theme {
-  --font-sans: 'Figtree Variable', ui-sans-serif, system-ui, sans-serif;
-  /* Nagłówki: elegancki szeryf, treść: geometryczny bezszeryfowy */
-  --font-display: 'Instrument Serif', ui-serif, Georgia, serif;
 
   /* Paleta premium: ciepła czerń i grafit, kość słoniowa, złoty akcent używany oszczędnie */
   --color-mist: #f6f4ef;

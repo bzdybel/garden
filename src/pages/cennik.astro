@@ -13,7 +13,8 @@ const services = (await getCollection('uslugi')).sort((a, b) => a.data.order - b
 const crumbs = [{ name: 'Cennik', href: '/cennik/' }];
 const year = new Date().getFullYear();
 const { data: t } = (await getEntry('cennik', 'cennik'))!;
-const { included, extras, faq } = t;
+const { included, extras } = t;
+const faq = t.faq.map((q) => ({ q: fill(q.q), a: fill(q.a) }));
 
 const offerCatalog = {
   '@type': 'OfferCatalog',

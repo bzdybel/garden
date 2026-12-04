@@ -13,8 +13,8 @@ hero:
   title: Nowoczesne zadaszenia tarasów
   accent: i pergole aluminiowe
   text: Projektujemy i montujemy zadaszenia, które łączą dom z ogrodem – z dachem ze szkła lub poliwęglanu, oświetleniem LED i zabudową na każdą pogodę.
-  image: ../zdjecia/strony/hero.jpg
-  imageAlt: Nowoczesne zadaszenie tarasu z aluminium w kolorze antracytu ze szklanym dachem i oświetleniem LED o zmierzchu
+  image: ../zdjecia/uslugi/zabudowy-tarasu.jpg
+  imageAlt: Nowoczesny dom z przeszkloną zabudową tarasu, przesuwnymi szklanymi ścianami i trawami ozdobnymi
   # Liczby po prawej stronie (widoczne na komputerze), maks. 4
   facts:
     - value: 5 lat
@@ -70,8 +70,8 @@ calculator:
     - Poznaj cenę
     - swojego zadaszenia
   text: Wybierz wypełnienie dachu i wymiary tarasu. Kalkulator pokaże orientacyjną cenę aluminiowego zadaszenia z transportem i montażem.
-  image: ../zdjecia/uslugi/zadaszenia-tarasow.jpg
-  imageAlt: Zadaszenie tarasowe z aluminium ze szklanym dachem przy domu jednorodzinnym – widok od strony ogrodu
+  image: ../zdjecia/poradnik/pozwolenie-zadaszenie-tarasu.jpg
+  imageAlt: Aluminiowe zadaszenie tarasu w kolorze antracytu przy białej elewacji z kinkietami i podświetlanymi donicami
   items:
     - Szkło bezpieczne 4.4.2
     - Poliwęglan lity 8 mm

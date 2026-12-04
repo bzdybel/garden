@@ -19,6 +19,7 @@ const [defW, defD] = [widths[0], depths[0]];
   class="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-8"
   data-calculator
   data-prices={JSON.stringify(prices)}
+  data-quote-time={site.czasWyceny}
 >
   <input type="hidden" name="access_key" value={site.form.accessKey} />
   <input type="hidden" name="subject" value={`Kalkulator zadaszeń – nowy kontakt ze strony ${site.name}`} />
@@ -99,7 +100,7 @@ const [defW, defD] = [widths[0], depths[0]];
       <legend class="contents">
         <span class="eyebrow">Krok 4</span>
         <span class="mt-2 block font-display text-3xl text-ink">Zamów dokładną wycenę</span>
-        <span class="mt-1 block text-sm text-muted">Bezpłatnie i bez zobowiązań. Oddzwonimy w ciągu 24 godzin roboczych, dopytamy o szczegóły i umówimy pomiar.</span>
+        <span class="mt-1 block text-sm text-muted">Bezpłatnie i bez zobowiązań. Oddzwonimy {site.czasWyceny}, dopytamy o szczegóły i umówimy pomiar.</span>
       </legend>
 
       <div class="mt-6 grid gap-5 sm:grid-cols-2">
@@ -335,7 +336,7 @@ const [defW, defD] = [widths[0], depths[0]];
         if (!res.ok) throw new Error(String(res.status));
         window.dataLayer?.push({ event: 'generate_lead', form: 'kalkulator', value: price, currency: 'PLN' });
         sent = true;
-        showStatus('Dziękujemy! Oddzwonimy w ciągu 24 godzin roboczych, żeby potwierdzić wycenę.', true);
+        showStatus(`Dziękujemy! Oddzwonimy ${form.dataset.quoteTime}, żeby potwierdzić wycenę.`, true);
         resetBtn.classList.remove('hidden');
       } catch {
         showStatus('Nie udało się wysłać formularza. Spróbuj ponownie lub zadzwoń do nas.');

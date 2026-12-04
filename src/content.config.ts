@@ -56,12 +56,13 @@ const realizacje = defineCollection({
       service: z.enum(serviceTypes),
       city: z.string(),
       date: z.coerce.date(),
-      size: z.string(),
+      // Pola opcjonalne – wpisz tylko prawdziwe dane; puste nie są wyświetlane
+      size: z.string().optional(),
       // System konstrukcji i kolor, np. „SMART, RAL 7016”
-      system: z.string(),
+      system: z.string().optional(),
       // Wypełnienie dachu, np. „szkło bezpieczne 4.4.2”
-      fill: z.string(),
-      duration: z.string(),
+      fill: z.string().optional(),
+      duration: z.string().optional(),
       featured: z.boolean().default(false),
       // Realizacja przykładowa (nie prawdziwy projekt): widoczna etykieta, noindex, poza sitemapą
       // i poza sekcją „Nasze realizacje w [mieście]”. Usunąć po podmianie na prawdziwą realizację.
@@ -133,6 +134,8 @@ const firma = defineCollection({
     foundingYear: z.number().int().min(1900).max(2100).nullable().default(null),
     phone: z.string().regex(/^\+?[\d\s]{9,}$/, 'Telefon: same cyfry i spacje, np. +48 600 100 200'),
     email: z.email('Nieprawidłowy adres e-mail'),
+    czasWyceny: z.string().min(1),
+    czasRealizacji: z.string().min(1),
     address: z.object({
       street: z.string(),
       postalCode: z.string().regex(/^\d{2}-\d{3}$/, 'Kod pocztowy w formacie 00-000'),
@@ -237,7 +240,19 @@ const kalkulatorStrona = page(
 
 const kontakt = page('kontakt', z.object({ seoTitle, description, title: z.string(), lead: z.string() }));
 const oferta = page('oferta', z.object({ seoTitle, description, title: z.string(), lead: z.string() }));
-const realizacjeLista = page('realizacje', z.object({ seoTitle, description, title: z.string(), lead: z.string(), cta }));
+const realizacjeLista = defineCollection({
+  loader: glob({ pattern: 'realizacje.md', base: `${T}/strony` }),
+  schema: ({ image }) =>
+    z.object({
+      seoTitle,
+      description,
+      title: z.string(),
+      lead: z.string(),
+      // Galeria zdjęć z montaży (bez opisu projektu) – wyświetlana pod listą realizacji
+      galeria: heading.extend({ lead: z.string(), zdjecia: z.array(z.object({ src: image(), alt })).min(1) }).optional(),
+      cta,
+    }),
+});
 const poradnikLista = page('poradnik', z.object({ seoTitle, description, title: z.string(), lead: z.string() }));
 const obszarDzialania = page('obszar-dzialania', z.object({ seoTitle, description, eyebrow: z.string(), title: z.string(), lead: z.string() }));
 

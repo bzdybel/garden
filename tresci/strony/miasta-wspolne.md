@@ -24,7 +24,7 @@ faq:
     a: Wstępną wycenę przygotujemy zdalnie na podstawie zdjęć i wymiarów tarasu. Następnie umawiamy pomiar {w-miescie} i przesyłamy ofertę ostateczną.
     aHeadquarters: '{miasto} to nasza siedziba – możesz obejrzeć próbki profili, kolorów i wypełnień w biurze, a pomiar umówimy w krótkim terminie.'
   - q: Ile trwa montaż zadaszenia {w-miescie}?
-    a: Sam montaż typowego zadaszenia tarasu trwa zwykle 1–2 dni, a większych konstrukcji z zabudową – do kilku dni. Termin ustalamy po podpisaniu umowy, w zależności od produkcji wybranego systemu.
+    a: Sam montaż typowego zadaszenia tarasu trwa zwykle 1–2 dni, a większych konstrukcji z zabudową – do kilku dni. Od podpisania umowy do montażu mija {czas-realizacji} – dokładny termin ustalamy przy zamówieniu.
   - q: Gdzie zgłosić zadaszenie tarasu {w-miescie}?
     a: Jeśli zadaszenie wymaga zgłoszenia, składa się je w organie administracji architektoniczno-budowlanej. W granicach miasta jest to {urzad}, a w gminach ościennych – starostwo powiatowe. Przygotujemy rysunki i opis techniczny.
 

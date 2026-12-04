@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { Image } from 'astro:assets';
+import { Image, Picture } from 'astro:assets';
 import { getCollection, getEntry, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/PageHeader.astro';
@@ -38,7 +38,7 @@ const specs = [
   ['Wypełnienie dachu', data.fill],
   ['Montaż', data.duration],
   ['Data realizacji', formatDate(data.date)],
-];
+].filter((row): row is [string, string] => Boolean(row[1]));
 // Przykładowa realizacja nie może udawać prawdziwego projektu w danych strukturalnych
 const schema = data.example ? [] : [
   projectSchema({
@@ -58,16 +58,11 @@ const schema = data.example ? [] : [
   <section class="section">
     <div class="container-x grid gap-12 lg:grid-cols-[1fr_340px]">
       <div class="space-y-6">
-        {
-          data.example && (
-            <p class="border-l-2 border-gold bg-mist px-5 py-4 text-sm text-muted">
-              <strong class="text-ink">Realizacja przykładowa.</strong> Opis i ilustracje pokazują typowy projekt tego rodzaju – wkrótce zastąpimy je zdjęciami z naszych montaży.
-            </p>
-          )
-        }
-        <Image
+        <Picture
           src={data.cover}
           alt={data.coverAlt}
+          formats={['avif']}
+          fallbackFormat="webp"
           widths={[640, 1024, 1400]}
           sizes="(min-width: 1024px) 66vw, 100vw"
           loading="eager"

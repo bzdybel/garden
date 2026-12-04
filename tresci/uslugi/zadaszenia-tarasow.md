@@ -7,7 +7,7 @@ lead: Taras pod aluminiowym dachem staje się drugim salonem – na poranną kaw
 order: 1
 priceFrom: 11900
 cover: ../zdjecia/uslugi/zadaszenia-tarasow.jpg
-coverAlt: Aluminiowe zadaszenie tarasowe ze szkłem bezpiecznym i oświetleniem LED w krokwiach przy nowoczesnym domu
+coverAlt: Aluminiowe zadaszenie tarasu z mlecznym poliwęglanem nad wypoczynkiem z rattanu, ławką i kostką brukową
 keywords: [zadaszenie tarasów, zadaszenie tarasu, zadaszenie tarasu nowoczesne, zadaszenie tarasowe, zadaszenia tarasowe, zadaszenia tarasów aluminiowe, zadaszenie tarasu szkło, zadaszenie tarasu poliwęglan]
 features:
   - title: Profile produkowane w Polsce

@@ -3,8 +3,9 @@
 # Puste pole ('') = informacja ukryta na stronie.
 
 name: Studio Pergoli
-# TODO: potwierdzić formę prawną
-legalName: Studio Pergoli Sp. z o.o.
+# Nazwa prawna – po rejestracji firmy wpisz pełną nazwę z CEIDG/KRS (np. „Studio Pergoli Sp. z o.o.”)
+# TODO: firma jeszcze niezałożona (stan 2026-12-04) – do tego czasu sama nazwa
+legalName: Studio Pergoli
 tagline: Pergole aluminiowe i zadaszenia tarasów premium
 # Krótki opis firmy (1–2 zdania) – dla Google i mediów społecznościowych
 description: Aluminiowe zadaszenia tarasów, pergole lamelowe i zabudowy szklane klasy premium. Profile produkowane w Polsce, montaż w całej Polsce, 5 lat gwarancji.
@@ -12,9 +13,14 @@ description: Aluminiowe zadaszenia tarasów, pergole lamelowe i zabudowy szklane
 # TODO: rok założenia (np. 2015) – pusty = ukryty
 foundingYear:
 
-# TODO: prawdziwe dane kontaktowe
+# TODO: prawdziwy telefon
 phone: +48 600 100 200
-email: kontakt@studiopergoli.pl
+email: studiopergoli@gmail.com
+
+# Czasy, które obiecujemy klientom – wstawiają się w tekstach jako {czas-wyceny} i {czas-realizacji}.
+# Wpisz je tak, by pasowały do zdania „Wstępną wycenę przygotujemy …” / „Montaż … od podpisania umowy”.
+czasWyceny: w ciągu 1 godziny roboczej
+czasRealizacji: do 3 tygodni
 address:
   street: ul. Biznesowa
   postalCode: 26-600
@@ -31,7 +37,7 @@ address:
 geo:
   lat: 51.4027
   lng: 21.1471
-# TODO: NIP bez kresek, np. 7962345678 – pusty = ukryty
+# TODO: NIP po założeniu firmy (bez kresek, np. 7962345678) – pusty = ukryty
 nip: ''
 
 # days: Monday Tuesday Wednesday Thursday Friday Saturday Sunday; label = tekst widoczny na stronie

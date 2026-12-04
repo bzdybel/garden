@@ -7,7 +7,7 @@ lead: Pergola daje to, czego nie da zwykłe zadaszenie – pełną kontrolę nad
 order: 2
 priceFrom: 19900
 cover: ../zdjecia/uslugi/pergole.jpg
-coverAlt: Pergola ogrodowa z aluminium – bioklimatyczna pergola lamelowa z obrotowymi lamelami i LED nad strefą wypoczynku
+coverAlt: Pergola aluminiowa z oświetleniem LED, roletami bocznymi i strefą wypoczynku przy basenie
 keywords: [pergola tarasowa, pergola aluminiowa, pergola lamelowa, pergola bioklimatyczna, pergole tarasowe, pergola, pergola szklana, pergola z tkaniną, pergola ogrodowa]
 features:
   - title: Regulacja światła i wentylacji

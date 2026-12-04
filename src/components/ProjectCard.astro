@@ -27,6 +27,6 @@ const { data } = project;
       {serviceLabels[data.service]} · {data.city}{data.example && <span class="ml-2 text-muted">· przykład</span>}
     </p>
     <H class="mt-2 text-2xl leading-snug decoration-gold underline-offset-4 group-hover:underline">{data.title}</H>
-    <p class="mt-2 text-sm text-muted">{data.size} · {data.system}</p>
+    {(data.size || data.system) && <p class="mt-2 text-sm text-muted">{[data.size, data.system].filter(Boolean).join(' · ')}</p>}
   </a>
 </article>

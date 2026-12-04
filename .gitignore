@@ -25,3 +25,6 @@ pnpm-debug.log*
 
 # materiały źródłowe od dostawcy – nie publikować w repozytorium
 Katalog.pdf
+
+# wybór zdjęć z materiałów źródłowych (kopie robocze)
+selected-for-website/
