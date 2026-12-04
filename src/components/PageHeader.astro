@@ -14,7 +14,8 @@ const { title, lead, eyebrow, crumbs } = Astro.props;
 <section class="border-b border-line">
   <div class="container-x pt-8 pb-16 sm:pb-24">
     <Breadcrumbs crumbs={[{ name: 'Strona główna', href: '/' }, ...crumbs]} />
-    <div data-reveal class="mt-16 grid gap-8 lg:mt-24 lg:grid-cols-[1fr_minmax(0,28rem)] lg:items-end lg:gap-16">
+    <!-- Bez data-reveal: H1 i lead są elementem LCP podstron, nie mogą czekać na JS -->
+    <div class="mt-16 grid gap-8 lg:mt-24 lg:grid-cols-[1fr_minmax(0,28rem)] lg:items-end lg:gap-16">
       <div>
         {eyebrow && <p class="eyebrow mb-8">{eyebrow}</p>}
         <h1 class="text-5xl leading-[1.05] tracking-[-0.035em] sm:text-6xl lg:text-7xl">{title}</h1>

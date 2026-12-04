@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import { getCollection, getEntry, render, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
@@ -69,9 +69,11 @@ const schema = [
           )
         }
       </p>
-      <Image
+      <Picture
         src={data.cover}
         alt={data.coverAlt}
+        formats={['avif']}
+        fallbackFormat="webp"
         widths={[640, 1024, 1400]}
         sizes="(min-width: 896px) 896px, 100vw"
         loading="eager"
