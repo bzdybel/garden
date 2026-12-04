@@ -41,6 +41,8 @@ faq:
     a: To ceny orientacyjne dla typowych wymiarów. Dokładną cenę podajemy po bezpłatnym pomiarze – i nie zmienia się ona po podpisaniu umowy.
   - q: Czy trzeba wpłacać zaliczkę?
     a: Tak, zaliczka wynosi 30% wartości zamówienia i pozwala zarezerwować termin oraz zamówić materiał. Resztę płacisz po montażu.
+  - q: Jak szybko dostanę wycenę i kiedy będzie montaż?
+    a: Wstępną wycenę przygotujemy {czas-wyceny} od zapytania. Montaż odbywa się {czas-realizacji} od podpisania umowy.
 
 # Ciemny baner na dole strony
 cta:

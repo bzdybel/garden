@@ -17,6 +17,8 @@ const globals: Record<string, string> = {
   nazwa: site.name,
   telefon: site.phone,
   email: site.email,
+  'czas-wyceny': site.czasWyceny,
+  'czas-realizacji': site.czasRealizacji,
   'w-siedzibie': hq.locative,
   'dane-firmy': companyLine,
   'lista-miast': cities

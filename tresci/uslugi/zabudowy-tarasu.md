@@ -8,7 +8,7 @@ order: 3
 priceFrom: 6900
 priceUnit: brutto za bok
 cover: ../zdjecia/uslugi/zabudowy-tarasu.jpg
-coverAlt: Zabudowa tarasu szklanymi ścianami przesuwnymi i aluminiowymi shuttersami w kolorze drewna pod aluminiowym zadaszeniem tarasowym
+coverAlt: Zabudowa tarasu bezramowymi szklanymi ścianami przesuwnymi w nowoczesnym domu z tarasem z desek
 keywords: [zabudowa tarasu, szklane ściany przesuwne na taras, zabudowa boczna pergoli, shuttersy, ściany szklane taras]
 features:
   - title: Osłona przed wiatrem i deszczem

@@ -14,7 +14,7 @@
 | Wiele stron | sekcja „Jak pracujemy” i ciemny baner „Taras, który staje się drugim salonem” | [`strony/wspolne.md`](strony/wspolne.md) |
 | Oferta `/uslugi/` | nagłówek i opis listy usług | [`strony/oferta.md`](strony/oferta.md) |
 | Usługa, np. `/uslugi/pergole/` | opis usługi, warianty z cenami „od”, zalety, pytania, zdjęcie | [`uslugi/`](uslugi/) → plik o nazwie z adresu, np. `pergole.md` |
-| Realizacje `/realizacje/` | nagłówek i opis listy | [`strony/realizacje.md`](strony/realizacje.md) |
+| Realizacje `/realizacje/` | nagłówek i opis listy, **galeria zdjęć z montaży** | [`strony/realizacje.md`](strony/realizacje.md) |
 | Realizacja, np. `/realizacje/pergola-lamelowa-krakow-zabierzow/` | opis, dane, zdjęcia | [`realizacje/`](realizacje/) → `pergola-lamelowa-krakow-zabierzow.md` |
 | Cennik `/cennik/` | nagłówek, „Co zawsze jest w cenie”, dodatki, pytania | [`strony/cennik.md`](strony/cennik.md) (ceny wariantów: pliki w `uslugi/`) |
 | Kalkulator `/kalkulator/` | teksty i pytania | [`strony/kalkulator.md`](strony/kalkulator.md) |
@@ -28,9 +28,9 @@
 | Kontakt `/kontakt/` | nagłówek i opis (dane kontaktowe: `firma.yaml`) | [`strony/kontakt.md`](strony/kontakt.md) |
 | Polityka prywatności | cała treść | [`strony/polityka-prywatnosci.md`](strony/polityka-prywatnosci.md) |
 | Strona główna, O nas | opinie klientów | [`opinie.yaml`](opinie.yaml) |
-| — | wszystkie zdjęcia | [`zdjecia/`](zdjecia/) (podfoldery: `strony`, `uslugi`, `realizacje`, `poradnik`) |
+| — | wszystkie zdjęcia | [`zdjecia/`](zdjecia/) (podfoldery: `strony`, `uslugi`, `realizacje`, `galeria`, `poradnik`) |
 
-**Zasada:** nazwa pliku = końcówka adresu strony. Strona `/realizacje/zadaszenie-tarasu-z-roleta-radom/` to plik `realizacje/zadaszenie-tarasu-z-roleta-radom.md`.
+**Zasada:** nazwa pliku = końcówka adresu strony. Strona `/realizacje/zadaszenie-tarasu-z-roleta-mirow/` to plik `realizacje/zadaszenie-tarasu-z-roleta-mirow.md`.
 
 **Nie wiesz, gdzie jest dany tekst?** Wyszukaj jego fragment – patrz [INSTRUKCJA.md → „Jak znaleźć tekst”](INSTRUKCJA.md#2-jak-znaleźć-tekst).
 
@@ -45,8 +45,10 @@ W tekstach można używać zmiennych w nawiasach klamrowych. Strona sama wstawi 
 | `{rok}` | bieżący rok | Cennik 2026 |
 | `{nazwa}` | nazwa firmy z `firma.yaml` | Studio Pergoli |
 | `{telefon}` | telefon z `firma.yaml` | +48 600 100 200 |
-| `{email}` | e-mail z `firma.yaml` | kontakt@studiopergoli.pl |
-| `{dane-firmy}` | nazwa prawna, adres i NIP | Studio Pergoli Sp. z o.o., ul. Ogrodowa 12, 26-600 Radom |
+| `{email}` | e-mail z `firma.yaml` | studiopergoli@gmail.com |
+| `{czas-wyceny}` | czas przygotowania wyceny z `firma.yaml` | w ciągu 1 godziny roboczej |
+| `{czas-realizacji}` | czas od umowy do montażu z `firma.yaml` | do 3 tygodni |
+| `{dane-firmy}` | nazwa prawna, adres i NIP | Studio Pergoli, ul. Ogrodowa 12, 26-600 Radom |
 | `{w-siedzibie}` | miasto siedziby w formie „w …” | w Radomiu |
 | `{lista-miast}` | wszystkie miasta poza siedzibą | w Warszawie, w Krakowie, … |
 | `{miasto}` | *(tylko `miasta-wspolne.md`)* nazwa miasta | Kraków |

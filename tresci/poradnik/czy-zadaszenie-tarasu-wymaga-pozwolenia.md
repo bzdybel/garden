@@ -4,7 +4,7 @@ seoTitle: Zadaszenie tarasu – pozwolenie czy zgłoszenie? (2026)
 description: Kiedy aluminiowe zadaszenie tarasu lub pergola wymaga zgłoszenia, a kiedy pozwolenia na budowę? Wyjaśniamy zasady i podpowiadamy, jak przygotować formalności.
 published: 2026-09-30
 cover: ../zdjecia/poradnik/pozwolenie-zadaszenie-tarasu.jpg
-coverAlt: Wolnostojące zadaszenie tarasowe z aluminium w ogrodzie przy domu jednorodzinnym
+coverAlt: Aluminiowe zadaszenie dziedzińca na słupach nad donicami i ławkami, ściany z oświetleniem kinkietowym
 relatedService: zadaszenia-tarasow
 faq:
   - q: Czy pergola lamelowa wymaga zgłoszenia?

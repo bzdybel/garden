@@ -7,12 +7,12 @@ Kolejność = priorytet. Gdzie dane trafiają w kodzie – kolumna „Plik”.
 
 | # | Informacja | Uwagi | Plik |
 |---|---|---|---|
-| 1.1 | Pełna nazwa prawna i forma prawna (sp. z o.o., JDG…) | Musi zgadzać się z KRS/CEIDG | `tresci/firma.yaml` → `legalName` |
-| 1.2 | NIP (oraz REGON / KRS, jeśli są) | Dziś `0000000000` – ukryty na stronie do czasu podania | `firma.yaml` → `nip` |
+| 1.1 | Pełna nazwa prawna i forma prawna (sp. z o.o., JDG…) | ✅ nazwa „Studio Pergoli” (2026-12-04); forma prawna – po założeniu firmy | `tresci/firma.yaml` → `legalName` |
+| 1.2 | NIP (oraz REGON / KRS, jeśli są) | ⏳ firma jeszcze niezałożona – NIP ukryty do czasu podania | `firma.yaml` → `nip` |
 | 1.3 | Adres siedziby (ulica, kod, miasto) | Identyczny jak w Profilu Firmy w Google | `firma.yaml` → `address` |
 | 1.4 | Czy pod adresem przyjmowani są klienci (showroom)? | Decyduje, czy w Google pokazujemy adres, czy tylko obszar działania | `firma.yaml` |
 | 1.5 | Główny numer telefonu | Dziś zastępczy `+48 600 100 200` | `firma.yaml` → `phone` |
-| 1.6 | Adres e-mail do zapytań | Dziś `kontakt@studiopergoli.pl` | `firma.yaml` → `email` |
+| 1.6 | Adres e-mail do zapytań | ✅ `studiopergoli@gmail.com` (2026-12-04) | `firma.yaml` → `email` |
 | 1.7 | Godziny otwarcia / kontaktu | Dziś pn–pt 8–17, sob 9–13 | `firma.yaml` → `openingHours` |
 | 1.8 | Rok założenia firmy | Ukryty w danych strukturalnych do czasu potwierdzenia | `firma.yaml` → `foundingYear` |
 | 1.9 | Domena: czy studiopergoli.pl jest zarejestrowana i kto ma dostęp do DNS | Potrzebne do podpięcia w Cloudflare | `astro.config.mjs`, `firma.yaml` |
@@ -62,7 +62,7 @@ Priorytetowo: realizacje z miast, które mają podstrony (Warszawa, Kraków, Ł�
 | 5.4 | Producent / dostawca profili i systemów (nazwy SMART, T-LINE, SKYLINE – czyje to systemy?) | treści usług |
 | 5.5 | Gwarancja: na co i na ile (konstrukcja, lakier, automatyka, montaż) | `firma.yaml` → `stats` |
 | 5.6 | Obciążenie śniegiem / wiatrem, certyfikaty, deklaracje właściwości użytkowych | wiarygodność + nowy poradnik |
-| 5.7 | Realny czas od zamówienia do montażu, warunki płatności (zaliczka?) | FAQ, cennik |
+| 5.7 | Realny czas od zamówienia do montażu, warunki płatności (zaliczka?) – ✅ wycena w 1 h, realizacja do 3 tygodni (`firma.yaml` → `czasWyceny`, `czasRealizacji`); zaliczka do potwierdzenia | FAQ, cennik |
 | 5.8 | Czy firma robi coś z drewna lub łączy aluminium z drewnem / okładzinami drewnopodobnymi? | frazy „drewniane” (ok. 19K/mies.) |
 | 5.9 | Czy montujecie pergole na balkonach? | fraza „pergola na balkon” |
 

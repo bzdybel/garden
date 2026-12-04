@@ -40,7 +40,7 @@ Zasada: tekst widoczny na stronie należy do `tresci/`, a nie do plików `.astro
 (`.github/workflows/sprawdz-tresci.yml`) dla każdego Pull Requesta, z adnotacją przy błędnej linii pliku.
 
 ## ⚠️ Przed publikacją
-- Obrazy w `tresci/zdjecia` to **ilustracje zastępcze** – podmień na prawdziwe zdjęcia.
+- Zdjęcia w `tresci/zdjecia` pochodzą z prawdziwych montaży (bez stocków i wizualizacji). **Nie uruchamiaj** `generate-placeholders.mjs --force` – nadpisze zdjęcia.
 - Domena `studiopergoli.pl` – potwierdzić rejestrację; dane firmy (adres, NIP, telefon) w `tresci/firma.yaml` są przykładowe. Lista danych do zebrania: [`docs/DANE-OD-KLIENTA.md`](docs/DANE-OD-KLIENTA.md).
 - **Realizacje w `tresci/realizacje/` i opinie są przykładowe** (`example: true` / „PRZYKŁAD”) – zastąp prawdziwymi.
 - Ceny w usługach, cenniku, kalkulatorze i artykule o cenach są poglądowe.

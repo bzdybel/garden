@@ -9,7 +9,7 @@ eyebrow: O nas
 title: Nowoczesne zadaszenia tarasów, które pokochasz
 lead: Zadaszony taras to coś więcej niż ochrona przed deszczem. To miejsce, które łączy dom z ogrodem, relaks z funkcjonalnością i styl z komfortem.
 image: ../zdjecia/strony/o-nas.jpg
-imageAlt: Zadaszenia tarasów z aluminium – taras z przeszkleniami bocznymi przy nowoczesnym domu jednorodzinnym
+imageAlt: Monter w rękawicach roboczych osadza aluminiowy profil zadaszenia tarasu podczas montażu
 
 # Nagłówek na dole strony
 values:
