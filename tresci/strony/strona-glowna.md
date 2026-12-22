@@ -21,8 +21,8 @@ hero:
       label: gwarancji na konstrukcję
     - value: PL
       label: profile produkowane w Polsce
-    - value: '16'
-      label: województw – montaż w całej Polsce
+    - value: '2016'
+      label: od tego roku działamy w branży
 
 # 01 – Oferta (kafelki usług pobierane są automatycznie z tresci/uslugi)
 offer:
@@ -48,14 +48,14 @@ systems:
       text: Modułowy system dla domów jednorodzinnych – najszybsza droga do zadaszonego tarasu.
       specs:
         - wymiary do 8 × 4,5 m
-        - standard RAL 7016, opcjonalnie dowolny RAL
+        - antracyt RAL 7016, inny kolor na zamówienie
         - zintegrowane odprowadzanie wody
     - name: T-LINE
       text: Prosta linia i zwiększona nośność. Dla dużych tarasów oraz zabudowy bliźniaczej i szeregowej.
       specs:
         - indywidualny rozmiar i kształt
         - możliwość zabudowy bocznej
-        - dowolny kolor RAL
+        - antracyt lub inny kolor RAL na zamówienie
     - name: SKYLINE
       text: Lekka optycznie, niezwykle solidna konstrukcja z ukrytym spadkiem dachu – dla najbardziej wymagających.
       specs:
@@ -74,7 +74,6 @@ calculator:
   imageAlt: Aluminiowe zadaszenie tarasu w kolorze antracytu przy białej elewacji z kinkietami i podświetlanymi donicami
   items:
     - Szkło bezpieczne 4.4.2
-    - Poliwęglan lity 8 mm
     - Poliwęglan komorowy 16 mm
 
 # 04 – „Jak pracujemy” – teksty w pliku wspolne.md
@@ -95,7 +94,7 @@ usp:
   items:
     - icon: ruler
       title: Projekt pod architekturę domu
-      text: Dobieramy system, wysokość i kolor do elewacji oraz stolarki – zadaszenie wygląda jak część domu.
+      text: Dobieramy system i wysokość do elewacji oraz okien – zadaszenie wygląda jak część domu.
     - icon: shield
       title: Profile produkowane w Polsce
       text: Aluminium o wysokich parametrach statycznych, odporne na wiatr, śnieg i korozję. Bez konserwacji.
@@ -104,7 +103,7 @@ usp:
       text: Oświetlenie w krokwiach, promienniki ciepła i czujniki pogodowe sterowane z telefonu.
     - icon: truck
       title: Jedna firma, cała Polska
-      text: Siedziba w Radomiu, montaż w każdym województwie. Jeden opiekun od wyceny do odbioru.
+      text: Siedziba w Radomiu, montaż w każdym województwie. Transport i pomiar bez dopłat.
 
 # 07 – Poradnik (3 najnowsze artykuły pobierane automatycznie)
 articles:
@@ -119,18 +118,24 @@ area:
   title:
     - 'Siedziba w Radomiu,'
     - montaż w całej Polsce
-  text: Nasze ekipy montażowe pracują w każdym województwie. Wstępną wycenę przygotujemy zdalnie na podstawie zdjęć i wymiarów, a pomiar umówimy w dogodnym terminie.
+  text: Montujemy w każdym województwie, a transport jest w cenie. Wstępną wycenę przygotujemy zdalnie na podstawie zdjęć i wymiarów, a bezpłatny pomiar umówimy w dogodnym terminie.
 
 # 09 – Najczęściej zadawane pytania. {w-siedzibie} i {lista-miast} uzupełniają się same z tresci/miasta
 faq:
   - q: Na jakim terenie działacie?
     a: Siedzibę mamy {w-siedzibie}, a montaż zadaszeń i pergoli wykonujemy w całej Polsce – m.in. {lista-miast}.
   - q: Ile kosztuje aluminiowe zadaszenie tarasu?
-    a: Zadaszenie SMART 3 × 2 m z poliwęglanem komorowym kosztuje od ok. 11 900 zł brutto z montażem. Cenę dla swoich wymiarów i wypełnienia sprawdzisz w kalkulatorze online.
+    a: Zadaszenie SMART 3 × 2 m z poliwęglanem komorowym kosztuje od ok. 13 300 zł brutto z transportem i montażem. Cenę dla swoich wymiarów i wypełnienia sprawdzisz w kalkulatorze online.
   - q: Jakie wypełnienie dachu oferujecie?
     a: Szkło bezpieczne 4.4.2, poliwęglan lity 8 mm oraz poliwęglan komorowy 16 mm. Doradzimy wybór w zależności od ekspozycji tarasu i oczekiwanego efektu.
   - q: Jaką gwarancję dajecie?
-    a: Na aluminiowe konstrukcje zadaszeń udzielamy 5 lat gwarancji.
+    a: Na konstrukcję dajemy 5 lat gwarancji (odbarwienia i odkształcenia), a na poliwęglan 10 lat. Na montaż obowiązują 3 lata rękojmi.
+  - q: Czy aluminiowe zadaszenie trzeba konserwować?
+    a: Nie. Konstrukcja aluminiowa nie wymaga malowania, impregnacji ani innej konserwacji.
+  - q: Jakie obciążenie śniegiem i wiatrem wytrzymuje zadaszenie?
+    a: Projektanci dobierają konstrukcję do miejsca montażu. W Radomiu jest to od 90 do 110 kg/m², a każda lokalizacja ma własne zalecenia. Na życzenie wystawiamy deklarację właściwości użytkowych dla Twojego zadaszenia.
+  - q: Czy mogę zobaczyć zadaszenie przed zamówieniem?
+    a: Tak. Po wcześniejszym umówieniu pokażemy w Radomiu niewielkie zadaszenie wystawowe.
   - q: Czy pomagacie w formalnościach?
     a: Tak. Podpowiadamy, czy zadaszenie wymaga zgłoszenia, i przygotowujemy rysunki oraz opis techniczny potrzebny w urzędzie.
 ---

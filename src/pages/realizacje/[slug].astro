@@ -7,7 +7,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import CtaBanner from '../../components/CtaBanner.astro';
 import { projectSchema } from '../../lib/schema';
-import { formatDate, serviceLabels } from '../../lib/labels';
+import { serviceLabels } from '../../lib/labels';
 import { cities } from '../../data/cities';
 
 export const getStaticPaths = (async () => {
@@ -37,7 +37,6 @@ const specs = [
   ['System', data.system],
   ['Wypełnienie dachu', data.fill],
   ['Montaż', data.duration],
-  ['Data realizacji', formatDate(data.date)],
 ].filter((row): row is [string, string] => Boolean(row[1]));
 // Przykładowa realizacja nie może udawać prawdziwego projektu w danych strukturalnych
 const schema = data.example ? [] : [
@@ -46,14 +45,13 @@ const schema = data.example ? [] : [
     description: data.description,
     path,
     images: [data.cover.src, ...data.gallery.map((g) => g.src.src)],
-    date: data.date,
     city: data.city,
   }),
 ];
 ---
 
 <BaseLayout title={data.title} description={data.description} image={data.cover} imageAlt={data.coverAlt} crumbs={crumbs} schema={schema} noindex={data.example}>
-  <PageHeader title={data.title} lead={data.description} eyebrow={`${serviceLabels[data.service]} · ${data.city}`} crumbs={crumbs} />
+  <PageHeader title={data.title} lead={data.description} eyebrow={[serviceLabels[data.service], data.city].filter(Boolean).join(' · ')} crumbs={crumbs} />
 
   <section class="section">
     <div class="container-x grid gap-12 lg:grid-cols-[1fr_340px]">
@@ -83,7 +81,7 @@ const schema = data.example ? [] : [
           data.testimonial && (
             <figure class=" bg-slate p-8 text-white">
               <blockquote class="font-display text-xl leading-relaxed text-white">„{data.testimonial.text}”</blockquote>
-              <figcaption class="mt-4 text-sm text-white/80">— {data.testimonial.author}, {data.city}</figcaption>
+              <figcaption class="mt-4 text-sm text-white/80">— {[data.testimonial.author, data.city].filter(Boolean).join(', ')}</figcaption>
             </figure>
           )
         }

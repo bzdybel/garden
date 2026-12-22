@@ -37,7 +37,6 @@ const schema = [
     image: data.cover.src,
     published: data.published,
     updated: data.updated,
-    author: data.author,
   }),
   ...(data.faq.length ? [faqSchema(data.faq)] : []),
 ];
@@ -59,7 +58,7 @@ const schema = [
       <Breadcrumbs crumbs={[{ name: 'Strona główna', href: '/' }, ...crumbs]} />
       <h1 class="mt-8 text-4xl leading-tight sm:text-5xl">{data.title}</h1>
       <p class="mt-5 text-sm text-muted">
-        {data.author} · <time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
+        <time datetime={data.published.toISOString()}>{formatDate(data.published)}</time>
         {
           data.updated && (
             <>

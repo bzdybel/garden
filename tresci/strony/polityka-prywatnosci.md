@@ -1,7 +1,8 @@
 ---
 # STRONA „POLITYKA PRYWATNOŚCI” – https://www.studiopergoli.pl/polityka-prywatnosci/
 # Treść jest POD kreskami „---”. {dane-firmy} i {email} uzupełniają się same z tresci/firma.yaml.
-# TODO: treść do weryfikacji przez prawnika przed publikacją
+# TODO: przed publikacją uzupełnić administratora (firma musi być zarejestrowana: nazwa, adres, NIP w firma.yaml)
+# i potwierdzić, że zapytania przechodzą przez Web3Forms (pkt 4 i 5)
 
 seoTitle: Polityka prywatności
 description: 'Polityka prywatności serwisu Studio Pergoli: kto przetwarza dane z formularza wyceny, w jakim celu, jak długo, Twoje prawa i pliki cookies.'
@@ -12,22 +13,35 @@ title: Polityka prywatności
 
 Administratorem danych osobowych jest {dane-firmy}. Kontakt w sprawie danych: [{email}](mailto:{email}).
 
-## 2. Cel i podstawa przetwarzania
+## 2. Jakie dane przetwarzamy
 
-Dane przesłane przez formularz kontaktowy (imię, telefon, e-mail, miejscowość, treść wiadomości) przetwarzamy w celu przygotowania wyceny i kontaktu w sprawie zapytania – na podstawie art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy) oraz art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes administratora).
+Dane podane w formularzu wyceny lub kalkulatorze: imię i nazwisko, telefon, adres e-mail, miejscowość, wybrane wymiary i treść wiadomości.
 
-## 3. Okres przechowywania
+## 3. Cel i podstawa prawna
 
-Dane przechowujemy przez czas niezbędny do obsługi zapytania, nie dłużej niż 12 miesięcy od ostatniego kontaktu, chyba że dojdzie do zawarcia umowy.
+- przygotowanie wyceny i kontakt w sprawie zapytania – art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy),
+- obrona przed roszczeniami i bezpieczeństwo strony – art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes administratora).
+
+Podanie danych jest dobrowolne, ale bez nich nie przygotujemy wyceny.
 
 ## 4. Odbiorcy danych
 
-Dane mogą być przekazywane podmiotom świadczącym usługi hostingowe, pocztowe i obsługi formularzy, wyłącznie w zakresie niezbędnym do realizacji celu.
+Dane mogą otrzymać podmioty, które pomagają nam prowadzić stronę i realizować zlecenia: dostawca hostingu (Cloudflare), dostawca formularzy (Web3Forms), dostawca poczty oraz współpracujący z nami projektanci, producent konstrukcji i ekipy montażowe – tylko w zakresie potrzebnym do wyceny i realizacji.
 
-## 5. Twoje prawa
+## 5. Przekazywanie danych poza EOG
 
-Masz prawo dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia, wniesienia sprzeciwu oraz skargi do Prezesa UODO.
+Część dostawców usług internetowych może przetwarzać dane poza Europejskim Obszarem Gospodarczym. Odbywa się to na zasadach przewidzianych w rozdziale V RODO.
 
-## 6. Pliki cookies
+## 6. Okres przechowywania
 
-Serwis nie używa cookies marketingowych bez Twojej zgody. Mapa Google na stronie kontaktowej ładuje się dopiero po kliknięciu.
+Dane z zapytań przechowujemy nie dłużej niż 12 miesięcy od ostatniego kontaktu. Jeśli zawrzemy umowę, przechowujemy je przez czas jej wykonywania, a następnie do upływu terminów przedawnienia roszczeń i terminów wynikających z przepisów podatkowych.
+
+## 7. Twoje prawa
+
+Możesz żądać dostępu do danych i ich kopii, sprostowania, usunięcia, ograniczenia przetwarzania oraz przeniesienia danych. Możesz też wnieść sprzeciw wobec przetwarzania opartego na prawnie uzasadnionym interesie, wycofać udzieloną zgodę w dowolnym momencie i złożyć skargę do Prezesa Urzędu Ochrony Danych Osobowych.
+
+Nie podejmujemy wobec Ciebie zautomatyzowanych decyzji i nie profilujemy danych z formularzy.
+
+## 8. Pliki cookies
+
+Strona nie używa cookies marketingowych ani analitycznych. Kalkulator zapamiętuje wybrane wymiary tylko w Twojej przeglądarce. Jeśli na stronie kontaktowej jest mapa Google, ładuje się dopiero po kliknięciu.

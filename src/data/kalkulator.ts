@@ -1,8 +1,12 @@
 /**
  * Cennik kalkulatora – aluminiowe zadaszenie tarasu SMART. Dane: tresci/cennik-kalkulatora.yaml.
- * Cena = odczyt z tabeli: wypełnienie dachu → głębokość (mm) → szerokość (mm). Kwoty brutto, z montażem.
+ * Cena = odczyt z tabeli: wypełnienie dachu → głębokość (mm) → szerokość (mm). Tabela zawiera kwoty netto, strona pokazuje brutto
+ * (stawka VAT: tresci/strony/kalkulator.md).
  */
-import { getCollection } from 'astro:content';
+import { getCollection, getEntry } from 'astro:content';
+
+const { vat } = (await getEntry('kalkulatorStrona', 'kalkulator'))!.data;
+export const gross = (net: number) => Math.round(net * (1 + vat / 100));
 
 export const materials = (await getCollection('kalkulator')).map((e) => ({ id: e.id, ...e.data }));
 

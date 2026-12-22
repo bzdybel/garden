@@ -8,22 +8,24 @@ name: Studio Pergoli
 legalName: Studio Pergoli
 tagline: Pergole aluminiowe i zadaszenia tarasów premium
 # Krótki opis firmy (1–2 zdania) – dla Google i mediów społecznościowych
-description: Aluminiowe zadaszenia tarasów, pergole lamelowe i zabudowy szklane klasy premium. Profile produkowane w Polsce, montaż w całej Polsce, 5 lat gwarancji.
+description: Aluminiowe zadaszenia tarasów, pergole lamelowe i zabudowy szklane klasy premium. Polskie profile, transport i montaż w cenie w całej Polsce, 5 lat gwarancji.
 
-# TODO: rok założenia (np. 2015) – pusty = ukryty
+# Rok założenia FIRMY (nie zespołu – ten działa od 2016 i jest w „stats”). Uzupełnić po rejestracji; pusty = ukryty
 foundingYear:
 
-# TODO: prawdziwy telefon
-phone: +48 600 100 200
+# TODO: telefon – klient ma go podać. Pusty = przyciski „Zadzwoń” i numer są ukryte na całej stronie
+phone: ''
+# TODO: klient chce kontakt@studiopergoli.pl – zmienić dopiero, gdy domena i skrzynka będą działać (inaczej maile przepadną)
 email: studiopergoli@gmail.com
 
 # Czasy, które obiecujemy klientom – wstawiają się w tekstach jako {czas-wyceny} i {czas-realizacji}.
-# Wpisz je tak, by pasowały do zdania „Wstępną wycenę przygotujemy …” / „Montaż … od podpisania umowy”.
+# Wpisz je tak, by pasowały do zdania „Wstępną wycenę przygotujemy …” / „Montaż … od zaksięgowania zaliczki”.
 czasWyceny: w ciągu 1 godziny roboczej
-czasRealizacji: do 3 tygodni
+czasRealizacji: do 45 dni roboczych
+# Ulica i kod: tylko jeśli klienci mogą tam przyjechać do Studio Pergoli. Puste = strona pokazuje samo miasto, bez mapy
 address:
-  street: ul. Biznesowa
-  postalCode: 26-600
+  street: ''
+  postalCode: ''
   city: Radom
   # Dopełniacz: „od Radomia”
   cityGenitive: Radomia
@@ -33,7 +35,7 @@ address:
   # Kod województwa (ISO 3166-2), mazowieckie = PL-14
   regionCode: PL-14
   country: PL
-# Współrzędne siedziby (z Map Google: prawy przycisk na pinezce → kliknij liczby, by skopiować)
+# Współrzędne siedziby – używane dopiero po wpisaniu ulicy (z Map Google: prawy przycisk na pinezce → kliknij liczby, by skopiować)
 geo:
   lat: 51.4027
   lng: 21.1471
@@ -46,16 +48,16 @@ openingHours:
     opens: '08:00'
     closes: '17:00'
     label: pon.–pt. 8:00–17:00
-  - days: [Saturday]
-    opens: '09:00'
-    closes: '13:00'
-    label: sob. 9:00–13:00
+  - days: [Saturday, Sunday]
+    opens: '08:00'
+    closes: '14:00'
+    label: sob.–niedz. 8:00–14:00
 
 # Ocena z Google – TYLKO prawdziwe dane (publikowanie zmyślonych opinii jest niezgodne z prawem).
 # published: true włącza sekcję opinii na stronie i gwiazdki w danych dla Google.
 rating:
-  value: 4.9
-  count: 87
+  value: 5
+  count: 0
   published: false
 
 # TODO: pełne adresy profili firmy (nie strony główne serwisów!) – puste = ukryte
@@ -66,11 +68,11 @@ social:
 
 # Liczby na stronie głównej i w O nas – tylko fakty, które można udowodnić
 stats:
+  - value: 1000+
+    label: montaży wykonanych przez nasz zespół
+  - value: '2016'
+    label: od tego roku działamy w branży
   - value: 5 lat
     label: gwarancji na konstrukcję
-  - value: '16'
-    label: województw – montujemy w całej Polsce
-  - value: 8 × 4,5 m
-    label: maksymalny moduł zadaszenia SMART
-  - value: RAL
-    label: dowolny kolor konstrukcji
+  - value: 10 lat
+    label: gwarancji na poliwęglan

@@ -39,10 +39,10 @@ const isActive = (href: string) => path.startsWith(href);
     </nav>
 
     <div class="hidden items-center gap-5 lg:flex">
-      <a href={phoneHref} class="hidden items-center gap-2 text-sm font-medium whitespace-nowrap transition-colors hover:text-gold xl:flex" aria-label={`Zadzwoń: ${site.phone}`}>
+      {site.phone && <a href={phoneHref} class="hidden items-center gap-2 text-sm font-medium whitespace-nowrap transition-colors hover:text-gold xl:flex" aria-label={`Zadzwoń: ${site.phone}`}>
         <Icon name="phone" class="size-4 text-gold" />
         {site.phone}
-      </a>
+      </a>}
       <a href="/kontakt/#wycena" class="btn-gold whitespace-nowrap">
         Bezpłatna wycena <Icon name="arrow-up-right" class="size-4" />
       </a>
@@ -69,7 +69,7 @@ const isActive = (href: string) => path.startsWith(href);
           }
         </ul>
         <a href="/kontakt/#wycena" class="btn-gold mt-6 w-full py-4">Bezpłatna wycena</a>
-        <a href={phoneHref} class="btn-secondary mt-3 w-full py-4"><Icon name="phone" class="size-4" />{site.phone}</a>
+        {site.phone && <a href={phoneHref} class="btn-secondary mt-3 w-full py-4"><Icon name="phone" class="size-4" />{site.phone}</a>}
       </nav>
     </details>
   </div>

@@ -52,8 +52,8 @@ const formLabel: Record<string, string> = {
   <PageHeader title={data.title} lead={data.lead} crumbs={crumbs}>
     <div class="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
       <a href="#wycena" class="btn-primary px-8 py-4 text-base">Bezpłatna wycena</a>
-      <a href={phoneHref} class="btn-secondary px-8 py-4 text-base"><Icon name="phone" class="size-4" />{site.phone}</a>
-      <p class="text-sm text-muted sm:ml-4">Cena od <strong class="text-lg text-ink">{formatPrice(data.priceFrom)}</strong> {data.priceUnit} z montażem</p>
+      {site.phone && <a href={phoneHref} class="btn-secondary px-8 py-4 text-base"><Icon name="phone" class="size-4" />{site.phone}</a>}
+      {data.priceFrom && <p class="text-sm text-muted sm:ml-4">Cena od <strong class="text-lg text-ink">{formatPrice(data.priceFrom)}</strong> {data.priceUnit} z montażem</p>}
     </div>
   </PageHeader>
 
@@ -94,11 +94,9 @@ const formLabel: Record<string, string> = {
               <li class="flex flex-col bg-white p-6 ring-1 ring-black/5">
                 <h3 class="text-xl">{v.name}</h3>
                 <p class="mt-2 flex-1 text-sm leading-relaxed text-muted">{v.text}</p>
-                {v.priceFrom && (
-                  <p class="mt-4 text-sm text-muted">
-                    od <strong class="text-xl text-ink">{formatPrice(v.priceFrom)}</strong>
-                  </p>
-                )}
+                <p class="mt-4 text-sm text-muted">
+                  {v.priceFrom ? <>od <strong class="text-xl text-ink">{formatPrice(v.priceFrom)}</strong></> : 'Wycena indywidualna'}
+                </p>
               </li>
             ))}
           </ul>
@@ -173,7 +171,7 @@ const formLabel: Record<string, string> = {
         <p class="eyebrow">Wycena</p>
         <h2 class="mt-2 text-3xl sm:text-4xl">Zamów bezpłatną wycenę – {data.name.toLowerCase()}</h2>
         <p class="mt-4 leading-relaxed text-muted">
-          Opisz, czego potrzebujesz, i podaj przybliżone wymiary. Oddzwonimy, umówimy bezpłatny pomiar i przygotujemy wizualizację 3D.
+          Opisz, czego potrzebujesz, i podaj przybliżone wymiary. Skontaktujemy się, umówimy bezpłatny pomiar i przygotujemy ofertę.
         </p>
         <p class="mt-8 font-display text-lg text-ink">Zobacz też</p>
         <ul class="mt-3 space-y-2">

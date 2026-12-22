@@ -17,6 +17,7 @@ const field =
   method="POST"
   class="scroll-mt-28 space-y-5 bg-white p-6 ring-1 ring-black/5 sm:p-8"
   data-contact-form
+  data-fallback={site.phone || site.email}
 >
   <input type="hidden" name="access_key" value={site.form.accessKey} />
   <input type="hidden" name="subject" value={`Nowe zapytanie ze strony ${site.name}`} />
@@ -91,7 +92,7 @@ const field =
       window.dataLayer?.push({ event: 'generate_lead', form: 'wycena' });
       window.location.href = '/dziekujemy/';
     } catch {
-      status!.textContent = 'Nie udało się wysłać formularza. Zadzwoń do nas lub spróbuj ponownie.';
+      status!.textContent = `Nie udało się wysłać formularza. Spróbuj ponownie albo skontaktuj się bezpośrednio: ${form.dataset.fallback}.`;
       status!.classList.remove('hidden');
       status!.classList.add('text-red-700');
       button.disabled = false;

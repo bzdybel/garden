@@ -19,12 +19,21 @@ values:
     - To nowa jakość życia.
 ---
 
-## Nowoczesny design, trwałość i funkcjonalność
+## Od 2016 roku i ponad 1000 montaży
 
-Projektujemy i montujemy aluminiowe zadaszenia tarasów, pergole oraz systemy zabudowy i zacieniania. Każda konstrukcja, która trafia do klienta, jest efektem dbałości o jakość i estetykę – tak, by z tarasu można było korzystać komfortowo przez cały rok.
+Projektujemy i montujemy aluminiowe zadaszenia tarasów, pergole oraz systemy zabudowy i zacieniania. Nasz zespół działa w branży od 2016 roku i ma za sobą ponad 1000 montaży. Siedzibę mamy {w-siedzibie}, a pracujemy w całej Polsce.
 
-Stosujemy profile aluminiowe produkowane w Polsce, o wysokich parametrach statycznych, odporne na wiatr i warunki atmosferyczne. Dach wypełniamy szkłem bezpiecznym 4.4.2, poliwęglanem litym lub komorowym, a konstrukcję lakierujemy w dowolnym kolorze RAL. Na konstrukcje udzielamy **5 lat gwarancji**.
+Stosujemy profile aluminiowe produkowane w Polsce. Dach wypełniamy szkłem bezpiecznym 4.4.2 albo poliwęglanem. Standardowym kolorem jest antracyt, a inne kolory RAL wykonujemy na zamówienie. Konstrukcja nie wymaga konserwacji.
 
-Siedzibę mamy {w-siedzibie}, a montaż wykonujemy w całej Polsce. Jeden opiekun prowadzi Twój projekt od pierwszej rozmowy do odbioru.
+## Gwarancja i dokumenty
 
-<!-- TODO: zdjęcia i krótkie bio właściciela/zespołu, historia firmy – wzmacnia zaufanie klientów i Google -->
+- **5 lat** gwarancji na konstrukcję: odbarwienia i odkształcenia
+- **10 lat** gwarancji na poliwęglan
+- **3 lata** rękojmi na montaż
+- **deklaracja właściwości użytkowych** wystawiana na życzenie, indywidualnie dla każdego zadaszenia
+
+Nośność konstrukcji projektanci dobierają do miejsca montażu, bo obciążenie śniegiem i wiatrem zależy od regionu. W Radomiu jest to od 90 do 110 kg/m².
+
+## Zobacz zadaszenie na żywo
+
+Po wcześniejszym umówieniu możesz obejrzeć w Radomiu niewielkie zadaszenie wystawowe. [Napisz do nas](/kontakt/#wycena), a ustalimy termin.

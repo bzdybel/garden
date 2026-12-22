@@ -22,11 +22,11 @@ const offerCatalog = {
   url: absoluteUrl('/cennik/'),
   provider: { '@id': businessId },
   itemListElement: services.flatMap((s) =>
-    s.data.variants.map((v) => ({
+    s.data.variants.filter((v) => v.priceFrom).map((v) => ({
       '@type': 'Offer',
       name: v.name,
       priceCurrency: 'PLN',
-      price: v.priceFrom ?? s.data.priceFrom,
+      price: v.priceFrom,
       itemOffered: { '@type': 'Service', name: `${s.data.name} – ${v.name}`, url: absoluteUrl(`/uslugi/${s.id}/`) },
     })),
   ),
@@ -78,7 +78,7 @@ const offerCatalog = {
                       <span class="text-muted">{v.text}</span>
                     </th>
                     <td class="p-4 pr-6 text-right align-top whitespace-nowrap">
-                      od <strong class="text-lg text-ink">{formatPrice(v.priceFrom ?? s.data.priceFrom)}</strong>
+                      {v.priceFrom ? <>od <strong class="text-lg text-ink">{formatPrice(v.priceFrom)}</strong></> : 'wycena indywidualna'}
                     </td>
                   </tr>
                 ))}
@@ -115,7 +115,7 @@ const offerCatalog = {
             {
               extras.map(({ name, price }) => (
                 <tr>
-                  <th scope="row" class="py-3 text-left font-normal">{name}</th>
+                  <th scope="row" class="py-3 pr-4 text-left font-normal">{name}</th>
                   <td class="py-3 text-right font-semibold whitespace-nowrap">{price}</td>
                 </tr>
               ))

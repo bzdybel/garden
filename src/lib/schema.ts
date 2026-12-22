@@ -18,7 +18,7 @@ export function businessSchema() {
     legalName: site.legalName,
     description: site.description,
     url: site.url,
-    telephone: site.phone,
+    ...(site.phone ? { telephone: site.phone } : {}),
     email: site.email,
     ...(site.foundingYear ? { foundingDate: String(site.foundingYear) } : {}),
     priceRange: site.priceRange,
@@ -26,13 +26,13 @@ export function businessSchema() {
     logo: absoluteUrl('/logo.png'),
     address: {
       '@type': 'PostalAddress',
-      streetAddress: site.address.street,
-      postalCode: site.address.postalCode,
+      ...(site.address.street ? { streetAddress: site.address.street, postalCode: site.address.postalCode } : {}),
       addressLocality: site.address.city,
       addressRegion: site.address.region,
       addressCountry: site.address.country,
     },
-    geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng },
+    // Współrzędne tylko z pełnym adresem – sam środek miasta wprowadzałby w błąd
+    ...(site.address.street ? { geo: { '@type': 'GeoCoordinates', latitude: site.geo.lat, longitude: site.geo.lng } } : {}),
     // Siedziba w Radomiu, usługi w całej Polsce
     areaServed: [{ '@type': 'Country', name: site.areaServed }, ...cities.map((c) => ({ '@type': 'City', name: c.name }))],
     openingHoursSpecification: site.openingHours.map((h) => ({
@@ -97,7 +97,7 @@ export function serviceSchema(opts: {
   description: string;
   path: string;
   image: string;
-  priceFrom: number;
+  priceFrom?: number;
   areaServed?: string[];
 }) {
   return {
@@ -110,17 +110,21 @@ export function serviceSchema(opts: {
     provider: { '@id': businessId },
     areaServed: opts.areaServed?.map((name) => ({ '@type': 'City', name })) ?? { '@type': 'Country', name: site.areaServed },
     // Cena „od” – usługa wyceniana na wymiar, więc AggregateOffer z dolną granicą, bez stanu magazynowego
-    offers: {
-      '@type': 'AggregateOffer',
-      priceCurrency: 'PLN',
-      lowPrice: opts.priceFrom,
-      priceSpecification: {
-        '@type': 'PriceSpecification',
-        minPrice: opts.priceFrom,
-        priceCurrency: 'PLN',
-        valueAddedTaxIncluded: true,
-      },
-    },
+    ...(opts.priceFrom
+      ? {
+          offers: {
+            '@type': 'AggregateOffer',
+            priceCurrency: 'PLN',
+            lowPrice: opts.priceFrom,
+            priceSpecification: {
+              '@type': 'PriceSpecification',
+              minPrice: opts.priceFrom,
+              priceCurrency: 'PLN',
+              valueAddedTaxIncluded: true,
+            },
+          },
+        }
+      : {}),
   };
 }
 
@@ -131,7 +135,6 @@ export function articleSchema(opts: {
   image: string;
   published: Date;
   updated?: Date;
-  author: string;
 }) {
   return {
     '@type': 'Article',
@@ -141,7 +144,7 @@ export function articleSchema(opts: {
     image: absoluteUrl(opts.image),
     datePublished: opts.published.toISOString(),
     dateModified: (opts.updated ?? opts.published).toISOString(),
-    author: { '@type': 'Organization', name: opts.author, url: site.url },
+    author: { '@type': 'Organization', name: site.name, url: site.url },
     publisher: { '@id': businessId },
     inLanguage: 'pl-PL',
   };
@@ -152,8 +155,7 @@ export function projectSchema(opts: {
   description: string;
   path: string;
   images: string[];
-  date: Date;
-  city: string;
+  city?: string;
 }) {
   return {
     '@type': 'CreativeWork',
@@ -161,9 +163,8 @@ export function projectSchema(opts: {
     description: opts.description,
     url: absoluteUrl(opts.path),
     image: opts.images.map(absoluteUrl),
-    dateCreated: opts.date.toISOString().slice(0, 10),
     creator: { '@id': businessId },
-    locationCreated: { '@type': 'Place', name: opts.city },
+    ...(opts.city ? { locationCreated: { '@type': 'Place', name: opts.city } } : {}),
   };
 }
 

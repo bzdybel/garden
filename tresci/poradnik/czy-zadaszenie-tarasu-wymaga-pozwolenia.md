@@ -1,50 +1,63 @@
 ---
 title: Czy zadaszenie tarasu wymaga pozwolenia lub zgłoszenia? Przepisy 2026
 seoTitle: Zadaszenie tarasu – pozwolenie czy zgłoszenie? (2026)
-description: Kiedy aluminiowe zadaszenie tarasu lub pergola wymaga zgłoszenia, a kiedy pozwolenia na budowę? Wyjaśniamy zasady i podpowiadamy, jak przygotować formalności.
+description: Zadaszony taras do 35 m² bez formalności, większy z dachem do 50 m² na zgłoszenie. Wyjaśniamy przepisy Prawa budowlanego obowiązujące od 7 stycznia 2026 r.
 published: 2026-09-30
+updated: 2026-12-22
 cover: ../zdjecia/poradnik/pozwolenie-zadaszenie-tarasu.jpg
 coverAlt: Aluminiowe zadaszenie dziedzińca na słupach nad donicami i ławkami, ściany z oświetleniem kinkietowym
 relatedService: zadaszenia-tarasow
 faq:
+  - q: Czy zadaszenie tarasu do 35 m² wymaga zgłoszenia?
+    a: Co do zasady nie. Od 7 stycznia 2026 r. przydomowy taras naziemny o powierzchni zabudowy do 35 m², z dachem do 35 m², nie wymaga ani pozwolenia na budowę, ani zgłoszenia.
+  - q: Taras z zadaszeniem jest w projekcie domu. Czy muszę coś zgłaszać?
+    a: Jeśli zadaszony taras jest częścią zatwierdzonego projektu budowlanego domu, obejmuje go pozwolenie na budowę lub zgłoszenie tego domu. Sprawdź, czy projekt pokazuje także zadaszenie, a nie tylko sam taras.
   - q: Czy pergola lamelowa wymaga zgłoszenia?
-    a: To zależy od tego, jak urząd zakwalifikuje konstrukcję (np. jako wiatę), od jej powierzchni i od liczby podobnych obiektów na działce. Przed montażem warto zapytać w starostwie lub urzędzie miasta, a w razie potrzeby złożyć zgłoszenie.
+    a: To zależy od tego, jak urząd zakwalifikuje konstrukcję – jako zadaszenie tarasu, wiatę czy inny obiekt – i od jej powierzchni. Przed montażem warto zapytać w starostwie lub urzędzie miasta.
   - q: Ile czeka się na zgłoszenie?
     a: Po złożeniu kompletnego zgłoszenia urząd ma 21 dni na wniesienie sprzeciwu. Jeśli go nie wniesie, można rozpocząć prace.
-  - q: Czy pomagacie w formalnościach?
-    a: Tak. Przygotowujemy rysunki i opis techniczny zadaszenia potrzebne do zgłoszenia lub do konsultacji w urzędzie.
 ---
 
-<!-- TODO: przed publikacją zweryfikować stan prawny (nowelizacja Prawa budowlanego obowiązująca od 7.01.2026) z architektem lub prawnikiem i uzupełnić dokładne podstawy prawne -->
+<!-- Podstawa: ustawa z 4.12.2025 (Dz.U. 2025 poz. 1847), art. 1 pkt 6 – nowe brzmienie art. 29 ust. 1 pkt 22 i ust. 2 pkt 31 Prawa budowlanego. Sprawdzone w tekście aktu 2026-12-22. -->
 
-Krótka odpowiedź: **to zależy od tego, jak urząd zakwalifikuje zadaszenie** – jako wiatę, część tarasu przydomowego czy rozbudowę budynku – oraz od jego powierzchni. Wyjaśniamy, na co zwrócić uwagę.
+Krótka odpowiedź: **przydomowy taras do 35 m² z dachem do 35 m² nie wymaga pozwolenia ani zgłoszenia**. Większy taras z dachem do 50 m² wymaga zgłoszenia. Przy większym dachu przygotuj się na pozwolenie na budowę.
 
-## Wiata, taras czy rozbudowa domu?
+## Progi powierzchni od 7 stycznia 2026 r.
 
-Zgodnie z definicją z Prawa budowlanego **budynek** to obiekt trwale związany z gruntem, wydzielony przegrodami budowlanymi, który ma fundamenty i dach. Zadaszenie oparte na słupach i otwarte z boków zwykle nie spełnia tych warunków – dlatego często traktowane jest jak **wiata** lub element **tarasu przydomowego**.
+Nowelizacja Prawa budowlanego wprost objęła zadaszone tarasy naziemne przy domach (art. 29 ust. 1 pkt 22 i ust. 2 pkt 31):
 
-Inaczej może być, gdy zadaszenie zostanie trwale zabudowane ścianami i zacznie pełnić funkcję pomieszczenia (np. ogrodu zimowego) albo gdy ingeruje w konstrukcję domu. Wtedy urząd może uznać je za **rozbudowę budynku**, która wymaga pozwolenia na budowę.
+| Taras (powierzchnia zabudowy) | Dach | Formalności |
+|---|---|---|
+| do 35 m² | do 35 m² | bez pozwolenia i bez zgłoszenia |
+| powyżej 35 m² | do 50 m² | zgłoszenie |
+| dowolny | powyżej 50 m² | co do zasady pozwolenie na budowę |
 
-## Powierzchnia ma znaczenie
+Jeśli taras ma do 35 m², ale dach jest większy niż 35 m², przepis nie opisuje tego przypadku wprost. Wtedy zapytaj w urzędzie przed zamówieniem konstrukcji.
 
-Od 2026 roku przepisy wprost odnoszą się do zadaszonych tarasów przydomowych, a obowiązki zależą od powierzchni. W uproszczeniu:
+Dla porównania: największe zadaszenie z naszego systemu SMART ma 8 × 4,5 m, czyli 36 m² dachu. Mniejsze wymiary mieszczą się w progu 35 m².
 
-- **mniejsze zadaszenia** (rzędu do 35 m²) mogą nie wymagać ani pozwolenia, ani zgłoszenia,
-- **większe** (rzędu do 50 m²) mogą wymagać zgłoszenia,
-- powyżej tych progów potrzebne jest zwykle **pozwolenie na budowę**.
+## Taras ujęty w projekcie domu
 
-Znaczenie ma też liczba podobnych obiektów na działce (np. wiat i carportów), dlatego zawsze bierzemy pod uwagę całe zagospodarowanie.
+Jeśli zadaszony taras jest w zatwierdzonym projekcie budowlanym domu, nie potrzebuje osobnej procedury, bo obejmują go formalności dla całego budynku. Zajrzyj do projektu i sprawdź, czy narysowano w nim **zadaszenie**, a nie tylko nawierzchnię tarasu. Jeżeli jest sam taras, zastosuj progi z tabeli.
+
+## Kiedy zasady mogą być inne?
+
+- **Zabudowane ściany.** Gdy zadaszenie zostanie trwale zamknięte i zacznie działać jak pomieszczenie, urząd może uznać je za rozbudowę domu.
+- **Taras na piętrze lub dachu.** Przepisy o progach dotyczą tarasów naziemnych.
+- **Zabytki i obszary chronione.** Obowiązują tam dodatkowe wymagania.
+- **Konstrukcja wolnostojąca w ogrodzie.** Może zostać uznana za wiatę, a wiaty mają własne limity.
 
 ## Plan miejscowy i odległości
 
-Nawet jeśli zadaszenie nie wymaga zgłoszenia, musi być zgodne z **miejscowym planem zagospodarowania przestrzennego** (MPZP) lub warunkami zabudowy – np. z wskaźnikiem powierzchni zabudowy czy linią zabudowy. Warto też zachować odpowiednie odległości od granicy działki.
+Nawet zadaszenie bez zgłoszenia musi być zgodne z **miejscowym planem zagospodarowania przestrzennego** (MPZP) lub warunkami zabudowy, na przykład ze wskaźnikiem powierzchni zabudowy i linią zabudowy. Zachowaj też wymagane odległości od granicy działki.
 
 ## Jak to załatwić w praktyce?
 
-1. Sprawdź MPZP dla swojej działki (geoportal gminy).
-2. Zapytaj w wydziale architektury starostwa lub urzędu miasta, jak zakwalifikują planowane zadaszenie.
-3. Jeśli potrzebne jest zgłoszenie – złóż je z rysunkami i opisem. Urząd ma 21 dni na sprzeciw.
+1. Zmierz taras i planowany dach, a potem porównaj wymiary z tabelą.
+2. Sprawdź MPZP dla swojej działki (geoportal gminy).
+3. W razie wątpliwości zapytaj w wydziale architektury starostwa lub urzędu miasta.
+4. Jeśli potrzebne jest zgłoszenie, złóż je przed rozpoczęciem prac. Urząd ma 21 dni na sprzeciw.
 
-Przygotowujemy rysunki i opis techniczny zadaszenia, które ułatwiają rozmowę z urzędem. Zobacz nasze [aluminiowe zadaszenia tarasów](/uslugi/zadaszenia-tarasow/) i [pergole](/uslugi/pergole/).
+Zobacz nasze [aluminiowe zadaszenia tarasów](/uslugi/zadaszenia-tarasow/) i sprawdź ceny w [kalkulatorze](/kalkulator/).
 
-*Artykuł ma charakter informacyjny i nie stanowi porady prawnej. Przepisy i ich interpretacje mogą się różnić w zależności od urzędu.*
+*Artykuł ma charakter informacyjny i nie stanowi porady prawnej. Źródło: ustawa z 4 grudnia 2025 r. o zmianie ustawy – Prawo budowlane (Dz.U. 2025 poz. 1847).*
