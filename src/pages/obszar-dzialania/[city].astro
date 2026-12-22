@@ -63,7 +63,7 @@ const schema = [
   <PageHeader eyebrow={city.region} title={f(t.title)} lead={city.intro} crumbs={crumbs}>
     <div class="mt-10 flex flex-col gap-3 sm:flex-row">
       <a href="#wycena" class="btn-gold py-4">Bezpłatna wycena <Icon name="arrow-up-right" class="size-4" /></a>
-      <a href={phoneHref} class="btn-secondary py-4"><Icon name="phone" class="size-4" />{site.phone}</a>
+      {site.phone && <a href={phoneHref} class="btn-secondary py-4"><Icon name="phone" class="size-4" />{site.phone}</a>}
     </div>
   </PageHeader>
 
@@ -75,9 +75,9 @@ const schema = [
         <Fragment set:html={f(page.rendered?.html ?? '')} />
       </div>
       <div class="self-start border-t border-ink pt-8" data-reveal style="--reveal-delay:1">
-        <h2 class="text-3xl">{f(t.areasTitle)}</h2>
-        <ul class="mt-6 flex flex-wrap gap-2">
-          {city.areas.map((a) => <li class="border border-line px-3 py-1.5 text-sm">{a}</li>)}
+        <h2 class="text-3xl">{f(t.factsTitle)}</h2>
+        <ul class="mt-6 space-y-3 text-sm">
+          {t.facts.map((x) => <li class="flex items-start gap-3"><Icon name="check" class="mt-0.5 size-4 shrink-0 text-gold-deep" />{f(x)}</li>)}
         </ul>
         <p class="mt-8 text-sm text-muted">
           {city.headquarters ? 'Siedziba firmy' : `Montaż ${city.locative} realizujemy z naszej siedziby w Radomiu`} · {city.region}

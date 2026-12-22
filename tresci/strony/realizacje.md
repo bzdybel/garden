@@ -3,10 +3,10 @@
 # Poszczególne realizacje: tresci/realizacje/*.md
 
 seoTitle: Realizacje – aluminiowe zadaszenia tarasów i pergole
-description: Nasze realizacje – aluminiowe zadaszenia tarasów SMART, T-LINE i SKYLINE, pergole lamelowe i zabudowy szklane w całej Polsce. Zdjęcia, wymiary, systemy.
+description: Nasze realizacje – aluminiowe zadaszenia tarasów SMART, T-LINE i SKYLINE oraz pergole w całej Polsce. Zdjęcia, systemy i wypełnienia dachu.
 
 title: Realizacje – zadaszenia tarasów i pergole
-lead: Każda z tych konstrukcji powstała na wymiar – dla konkretnego ogrodu, domu i rodziny. Zobacz zdjęcia, wymiary i zastosowane materiały.
+lead: 'Zobacz zadaszenia i pergole wykonane przez nasz zespół: systemy, wypełnienia dachu i zdjęcia z miejsca montażu.'
 
 # GALERIA – zdjęcia z naszych montaży (pod listą realizacji).
 # Nowe zdjęcie: wgraj je do tresci/zdjecia/galeria/ i dopisz na liście poniżej
@@ -30,6 +30,8 @@ galeria:
       alt: Zadaszenie tarasu SMART ze szkłem wzdłuż ściany domu z wyjściem na ogród
     - src: ../zdjecia/galeria/galeria-poliweglan-mleczny-02.jpg
       alt: Zadaszenie tarasu z mlecznym poliwęglanem przy parterowym domu, widok z trawnika
+    - src: ../zdjecia/galeria/galeria-detal-uchwyt-montazowy-01.webp
+      alt: Uchwyt montażowy przykręcony do aluminiowej belki nad szklanym dachem zadaszenia tarasu
 
 cta:
   title: Chcesz podobne

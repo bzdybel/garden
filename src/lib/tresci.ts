@@ -3,12 +3,12 @@
  * Dzięki nim klient nie musi co roku ani po zmianie telefonu poprawiać wielu plików.
  * Lista zmiennych jest opisana w tresci/README.md – przy dodaniu nowej zaktualizuj też README.
  */
-import { site } from '../config/site';
+import { addressLine, site } from '../config/site';
 import { cities } from '../data/cities';
 
 const hq = cities.find((c) => c.headquarters)!;
 
-const companyLine = [site.legalName, `${site.address.street}, ${site.address.postalCode} ${site.address.city}`, site.nip && `NIP ${site.nip}`]
+const companyLine = [site.legalName, addressLine, site.nip && `NIP ${site.nip}`]
   .filter(Boolean)
   .join(', ');
 

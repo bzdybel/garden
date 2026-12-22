@@ -41,7 +41,7 @@ const socialLabels = { facebook: ['Facebook', 'Fb'], instagram: ['Instagram', 'I
         <p class={colHeading}>Obszar działania</p>
         <ul class="text-sm lg:space-y-3.5">
           {
-            cities.map((c) => (
+            cities.slice(0, 10).map((c) => (
               <li>
                 <a href={`/obszar-dzialania/${c.slug}/`} class={link}>
                   Zadaszenia tarasów {c.locative}
@@ -49,14 +49,15 @@ const socialLabels = { facebook: ['Facebook', 'Fb'], instagram: ['Instagram', 'I
               </li>
             ))
           }
+          <li><a href="/obszar-dzialania/" class={link}>Wszystkie miasta</a></li>
         </ul>
       </div>
 
       <!-- NAP – identyczny jak w Profilu Firmy w Google -->
       <address class="space-y-3.5 text-sm not-italic">
         <p class={colHeading}>Kontakt</p>
-        <p class="text-white/80">{site.name}<br />{site.address.street}<br />{site.address.postalCode} {site.address.city}<br /><span class="text-white/50">Montaż w całej Polsce</span></p>
-        <p><a href={phoneHref} class={link}>{site.phone}</a></p>
+        <p class="text-white/80">{site.name}<br />{site.address.street && <>{site.address.street}<br />{site.address.postalCode}{' '}</>}{site.address.city}<br /><span class="text-white/50">Montaż w całej Polsce</span></p>
+        {site.phone && <p><a href={phoneHref} class={link}>{site.phone}</a></p>}
         <p><a href={mailHref} class={link}>{site.email}</a></p>
         <ul class="text-white/60">{site.openingHours.map((h) => <li>{h.label}</li>)}</ul>
       </address>
@@ -88,7 +89,7 @@ const socialLabels = { facebook: ['Facebook', 'Fb'], instagram: ['Instagram', 'I
 </footer>
 
 <!-- Pasek CTA na telefonach – najwięcej zapytań w tej branży to telefony z mobile -->
-<div class="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-ink bg-white pb-[env(safe-area-inset-bottom)] lg:hidden">
-  <a href={phoneHref} class="btn py-4 text-ink"><Icon name="phone" class="size-4" />Zadzwoń</a>
+<div class:list={['fixed inset-x-0 bottom-0 z-40 grid border-t border-ink bg-white pb-[env(safe-area-inset-bottom)] lg:hidden', site.phone && 'grid-cols-2']}>
+  {site.phone && <a href={phoneHref} class="btn py-4 text-ink"><Icon name="phone" class="size-4" />Zadzwoń</a>}
   <a href="/kontakt/#wycena" class="btn-gold py-4">Wycena <Icon name="arrow-up-right" class="size-4" /></a>
 </div>

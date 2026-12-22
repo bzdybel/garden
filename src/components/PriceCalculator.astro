@@ -1,13 +1,16 @@
 ---
+import { getEntry } from 'astro:content';
 import Icon from './Icon.astro';
 import { site } from '../config/site';
-import { depths, materials, widths } from '../data/kalkulator';
+import { depths, gross, materials, widths } from '../data/kalkulator';
 
 const field =
   'mt-1.5 block w-full border border-black/15 bg-white px-4 py-3 text-base focus:border-ink focus:ring-2 focus:ring-ink/30 focus:outline-none data-[invalid]:border-red-600 data-[invalid]:ring-red-600/20';
 const chip =
   'flex cursor-pointer items-center justify-center border border-black/10 bg-white px-2 py-3 text-sm font-semibold tabular-nums transition-colors hover:border-ink has-checked:border-ink has-checked:bg-ink has-checked:text-white has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ink';
-const prices = Object.fromEntries(materials.map((m) => [m.id, { label: m.label, prices: m.prices }]));
+const { vatInfo } = (await getEntry('kalkulatorStrona', 'kalkulator'))!.data;
+// Tabela jest netto, konsument musi widzieć kwotę do zapłaty (brutto); netto pokazujemy pomocniczo
+const prices = Object.fromEntries(materials.map((m) => [m.id, { label: m.label, net: m.prices }]));
 const fmt = (mm: number) => (mm / 1000).toLocaleString('pl-PL') + ' m';
 const [defW, defD] = [widths[0], depths[0]];
 ---
@@ -19,7 +22,9 @@ const [defW, defD] = [widths[0], depths[0]];
   class="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_380px] lg:gap-8"
   data-calculator
   data-prices={JSON.stringify(prices)}
+  data-vat-factor={gross(1e6) / 1e6}
   data-quote-time={site.czasWyceny}
+  data-fallback={site.phone || site.email}
 >
   <input type="hidden" name="access_key" value={site.form.accessKey} />
   <input type="hidden" name="subject" value={`Kalkulator zadaszeń – nowy kontakt ze strony ${site.name}`} />
@@ -33,7 +38,7 @@ const [defW, defD] = [widths[0], depths[0]];
         <span class="eyebrow">Krok 1</span>
         <span class="mt-2 block font-display text-3xl text-ink">Wypełnienie dachu</span>
       </legend>
-      <div class="mt-5 grid gap-3 md:grid-cols-3">
+      <div class="mt-5 grid gap-3 md:grid-cols-2">
         {
           materials.map((m, i) => (
             <label class="flex cursor-pointer gap-3 border border-black/10 p-4 transition-colors hover:border-ink has-checked:border-gold-deep has-checked:bg-mist has-checked:ring-1 has-checked:ring-gold-deep has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ink">
@@ -159,9 +164,10 @@ const [defW, defD] = [widths[0], depths[0]];
     <div class="mt-6">
       <p class="text-sm text-white/70">Cena orientacyjna z montażem</p>
       <p class="mt-1 flex items-center gap-3 font-display text-5xl text-white tabular-nums">
-        <span data-out-price>ok. {materials[0].prices[defD][defW].toLocaleString('pl-PL')} zł</span>
+        <span data-out-price>ok. {gross(materials[0].prices[defD][defW]).toLocaleString('pl-PL')} zł</span>
       </p>
-      <p class="mt-1 text-xs text-white/60">brutto, z transportem i montażem</p>
+      <p class="mt-1 text-xs text-white/60">brutto, z transportem i montażem · <span data-out-net>{materials[0].prices[defD][defW].toLocaleString('pl-PL')} zł netto</span></p>
+      <p class="mt-1 text-xs text-white/60">{vatInfo}</p>
       <p class="mt-4 text-sm leading-relaxed text-white/80">
         Dokładną cenę podamy po bezpłatnym pomiarze – zależy od wysokości montażu, kształtu tarasu, koloru i dodatków.
       </p>
@@ -173,7 +179,7 @@ const [defW, defD] = [widths[0], depths[0]];
 
     <ul class="mt-6 grid grid-cols-2 gap-x-3 gap-y-2 text-xs text-white/80">
       {
-        ['5 lat gwarancji', 'Montaż w całej Polsce', 'Profile z Polski', 'Dowolny kolor RAL'].map((f) => (
+        ['5 lat gwarancji', 'Montaż w całej Polsce', 'Profile z Polski', 'Bez konserwacji'].map((f) => (
           <li class="flex items-center gap-1.5">
             <Icon name="check" class="size-4 shrink-0 text-gold" />
             {f}
@@ -192,7 +198,7 @@ const [defW, defD] = [widths[0], depths[0]];
 </noscript>
 
 <script>
-  type Prices = Record<string, { label: string; prices: Record<string, Record<string, number>> }>;
+  type Prices = Record<string, { label: string; net: Record<string, Record<string, number>> }>;
 
   const STORAGE_KEY = 'kalkulator-zadaszen';
   const nf = new Intl.NumberFormat('pl-PL');
@@ -210,6 +216,7 @@ const [defW, defD] = [widths[0], depths[0]];
     const name = $<HTMLInputElement>('[data-name]');
     const consents = [...form.querySelectorAll<HTMLInputElement>('[data-consent]')];
     let sent = false;
+    const vatFactor = Number(form.dataset.vatFactor);
     let price = 0;
 
     const validPhone = (v: string) => v.replace(/[-\s()]/g, '').length >= 9 && /^[0-9+\-\s()]+$/.test(v);
@@ -228,14 +235,16 @@ const [defW, defD] = [widths[0], depths[0]];
 
     function update() {
       const { material, width, depth } = selection();
-      price = prices[material]?.prices[depth]?.[width] ?? 0;
+      const net = prices[material]?.net[depth]?.[width] ?? 0;
+      price = Math.round(net * vatFactor);
       const area = (Number(width) * Number(depth)) / 1e6;
 
       $('[data-out-material]').textContent = prices[material]?.label ?? '';
       $('[data-out-dims]').textContent = `${meters(width)} × ${meters(depth)} m`;
       $('[data-out-area]').textContent = `${nf.format(area)} m²`;
       $('[data-out-price]').textContent = `ok. ${nf.format(price)} zł`;
-      $<HTMLInputElement>('[data-price-field]').value = `ok. ${nf.format(price)} zł brutto (orientacyjnie)`;
+      $('[data-out-net]').textContent = `${nf.format(net)} zł netto`;
+      $<HTMLInputElement>('[data-price-field]').value = `ok. ${nf.format(price)} zł brutto / ${nf.format(net)} zł netto (orientacyjnie)`;
 
       // Rzut z góry: stała skala, ściana domu u góry
       const s = 0.035;
@@ -339,7 +348,7 @@ const [defW, defD] = [widths[0], depths[0]];
         showStatus(`Dziękujemy! Oddzwonimy ${form.dataset.quoteTime}, żeby potwierdzić wycenę.`, true);
         resetBtn.classList.remove('hidden');
       } catch {
-        showStatus('Nie udało się wysłać formularza. Spróbuj ponownie lub zadzwoń do nas.');
+        showStatus(`Nie udało się wysłać formularza. Spróbuj ponownie albo skontaktuj się bezpośrednio: ${form.dataset.fallback}.`);
       } finally {
         submit.disabled = false;
         submit.textContent = sent ? 'Wyślij ponownie' : 'Wyślij zapytanie';

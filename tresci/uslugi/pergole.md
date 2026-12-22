@@ -5,7 +5,6 @@ seoTitle: Pergola tarasowa aluminiowa – lamelowa, bioklimatyczna
 description: Aluminiowe pergole tarasowe na wymiar – lamelowe (bioklimatyczne), szklane i tkaninowe. Automatyka, czujniki pogodowe, LED. Montaż w całej Polsce.
 lead: Pergola daje to, czego nie da zwykłe zadaszenie – pełną kontrolę nad światłem, cieniem i przewiewem. Jednym ruchem lamel zmienisz słoneczny taras w zacienione, przewiewne wnętrze.
 order: 2
-priceFrom: 19900
 cover: ../zdjecia/uslugi/pergole.jpg
 coverAlt: Pergola aluminiowa z oświetleniem LED, roletami bocznymi i strefą wypoczynku przy basenie
 keywords: [pergola tarasowa, pergola aluminiowa, pergola lamelowa, pergola bioklimatyczna, pergole tarasowe, pergola, pergola szklana, pergola z tkaniną, pergola ogrodowa]
@@ -21,20 +20,17 @@ features:
 variants:
   - name: Pergola lamelowa
     text: Ruchome lamele aluminiowe z regulacją światła i wentylacji. Opcjonalnie automatyczne sterowanie i dach przesuwny.
-    priceFrom: 29900
   - name: Pergola szklana
     text: Minimalistyczna konstrukcja z dachem ze szkła bezpiecznego 4.4.2. Maksymalna przejrzystość, możliwość dodania przeszkleń bocznych.
-    priceFrom: 19900
   - name: Pergola tkaninowa
     text: Lekka konstrukcja z napinaną tkaniną techniczną rozwijaną automatycznie. Doskonała ochrona przed słońcem i UV, opcjonalnie LED w tkaninie.
-    priceFrom: 21900
 faq:
   - q: Czym różni się pergola lamelowa od zadaszenia tarasu?
     a: Zadaszenie ma stały dach ze szkła lub poliwęglanu. Pergola lamelowa ma ruchome lamele, które można otworzyć lub zamknąć – regulujesz ilość światła, cienia i przewiewu. Zamknięte lamele chronią także przed deszczem.
   - q: Czy pergola lamelowa chroni przed deszczem?
     a: Tak. Po zamknięciu lamele tworzą szczelny dach, a woda spływa systemem rynien ukrytym w konstrukcji. Czujnik deszczu może zamknąć lamele automatycznie.
   - q: Ile kosztuje pergola aluminiowa?
-    a: Pergola szklana kosztuje od ok. 19 900 zł, tkaninowa od ok. 21 900 zł, a lamelowa od ok. 29 900 zł brutto z montażem. Cena zależy od wymiarów, automatyki i dodatków.
+    a: Pergole wyceniamy indywidualnie, bo cena zależy od wymiarów, rodzaju dachu, automatyki i dodatków. Wycena i pomiar są bezpłatne, a transport i montaż są w cenie.
   - q: Czy pergolę można postawić z dala od domu?
     a: Tak. Każdą pergolę wykonujemy także jako wolnostojącą – np. nad basenem, kuchnią letnią albo w głębi ogrodu.
 ---

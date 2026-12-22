@@ -12,8 +12,6 @@ seoTitle: Pergola bioklimatyczna – jak działa i ile kosztuje
 description: Jak działa pergola bioklimatyczna z obrotowymi lamelami, kiedy warto ją wybrać i ile kosztuje z montażem? Wyjaśniamy na przykładach z naszych realizacji.
 # Data publikacji (rok-miesiąc-dzień); przy dużej aktualizacji dopisz linię: updated: 2027-03-01
 published: 2026-11-20
-# Autor – najlepiej imię i nazwisko osoby z firmy (buduje zaufanie Google)
-author: Zespół Studio Pergoli
 # Zdjęcie główne (wgraj do tresci/zdjecia/poradnik/) i jego opis (10–140 znaków)
 cover: ../zdjecia/poradnik/pergola-bioklimatyczna.jpg
 coverAlt: Aluminiowa pergola bioklimatyczna z otwartymi lamelami nad strefą wypoczynku w ogrodzie

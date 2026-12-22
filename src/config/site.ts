@@ -26,7 +26,10 @@ export const site = {
 /** Profile społecznościowe z uzupełnionym adresem */
 export const socialLinks = Object.entries(site.social).filter(([, href]) => href) as [keyof typeof site.social, string][];
 
+/** Telefon jest opcjonalny – przyciski „Zadzwoń” pokazujemy tylko, gdy site.phone jest uzupełniony */
 export const phoneHref = `tel:${site.phone.replace(/\s/g, '')}`;
+/** Pełny adres albo samo miasto, gdy ulica nie jest podana (nie przyjmujemy klientów pod adresem) */
+export const addressLine = site.address.street ? `${site.address.street}, ${site.address.postalCode} ${site.address.city}` : site.address.city;
 export const mailHref = `mailto:${site.email}`;
 
 export const nav = [

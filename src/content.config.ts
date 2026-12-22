@@ -36,7 +36,8 @@ const uslugi = defineCollection({
       description,
       lead: z.string(),
       order: z.number(),
-      priceFrom: z.number(),
+      // Cena „od” brutto – pusta = „wycena indywidualna”
+      priceFrom: z.number().optional(),
       priceUnit: z.string().default('brutto'),
       cover: image(),
       coverAlt: alt,
@@ -54,7 +55,9 @@ const realizacje = defineCollection({
       title: z.string(),
       description,
       service: z.enum(serviceTypes),
-      city: z.string(),
+      // Miejscowość tylko za zgodą klienta – bez niej strona jej nie pokazuje
+      city: z.string().optional(),
+      // Tylko do kolejności na liście – data nie jest wyświetlana
       date: z.coerce.date(),
       // Pola opcjonalne – wpisz tylko prawdziwe dane; puste nie są wyświetlane
       size: z.string().optional(),
@@ -83,7 +86,6 @@ const poradnik = defineCollection({
       description,
       published: z.coerce.date(),
       updated: z.coerce.date().optional(),
-      author: z.string().default('Zespół Studio Pergoli'),
       cover: image(),
       coverAlt: alt,
       relatedService: z.enum(serviceTypes).optional(),
@@ -104,7 +106,6 @@ const miasta = defineCollection({
     order: z.number(),
     intro: z.string(),
     local: z.string(),
-    areas: z.array(z.string()),
     /** Dodatkowe, lokalne pytania – wyświetlane przed pytaniami wspólnymi */
     faq,
   }),
@@ -132,13 +133,13 @@ const firma = defineCollection({
     tagline: z.string(),
     description,
     foundingYear: z.number().int().min(1900).max(2100).nullable().default(null),
-    phone: z.string().regex(/^\+?[\d\s]{9,}$/, 'Telefon: same cyfry i spacje, np. +48 600 100 200'),
+    phone: z.string().regex(/^(\+?[\d\s]{9,})?$/, 'Telefon: same cyfry i spacje, np. +48 600 100 200, albo puste pole'),
     email: z.email('Nieprawidłowy adres e-mail'),
     czasWyceny: z.string().min(1),
     czasRealizacji: z.string().min(1),
     address: z.object({
       street: z.string(),
-      postalCode: z.string().regex(/^\d{2}-\d{3}$/, 'Kod pocztowy w formacie 00-000'),
+      postalCode: z.string().regex(/^(\d{2}-\d{3})?$/, 'Kod pocztowy w formacie 00-000 albo puste pole'),
       city: z.string(),
       cityGenitive: z.string(),
       region: z.string(),
@@ -167,7 +168,7 @@ const kalkulator = defineCollection({
   schema: z.object({
     label: z.string(),
     text: z.string(),
-    // głębokość (mm) → szerokość (mm) → cena brutto
+    // głębokość (mm) → szerokość (mm) → cena netto
     prices: z.record(z.string(), z.record(z.string(), z.number().positive('Cena musi być liczbą większą od zera'))),
   }),
 });
@@ -235,7 +236,7 @@ const cennik = page(
 
 const kalkulatorStrona = page(
   'kalkulator',
-  z.object({ seoTitle, description, eyebrow: z.string(), title: z.string(), lead: z.string(), faqTitle: z.string(), faq }),
+  z.object({ seoTitle, description, eyebrow: z.string(), title: z.string(), lead: z.string(), vat: z.number().min(0).max(23), vatInfo: z.string(), faqTitle: z.string(), faq }),
 );
 
 const kontakt = page('kontakt', z.object({ seoTitle, description, title: z.string(), lead: z.string() }));
@@ -264,7 +265,8 @@ const miastaWspolne = page(
     description: z.string(),
     title: z.string(),
     localTitle: z.string(),
-    areasTitle: z.string(),
+    factsTitle: z.string(),
+    facts: z.array(z.string()),
     offer: heading,
     faqTitle: z.string(),
     faq: z.array(z.object({ q: z.string(), a: z.string(), aHeadquarters: z.string().optional() })),

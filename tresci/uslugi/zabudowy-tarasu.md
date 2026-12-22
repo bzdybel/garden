@@ -5,8 +5,6 @@ seoTitle: Zabudowa tarasu – szklane ściany przesuwne, shuttersy
 description: Zabudowy boczne zadaszeń i pergoli – szklane ściany przesuwne i shuttersy aluminiowe. Osłona przed wiatrem, deszczem i spojrzeniami. Montaż w całej Polsce.
 lead: Ściany boczne zamieniają zadaszony taras w osłoniętą przestrzeń, z której korzystasz od wiosny do późnej jesieni. Szkło zachowuje widok na ogród, a shuttersy dodają prywatności i architektonicznego charakteru.
 order: 3
-priceFrom: 6900
-priceUnit: brutto za bok
 cover: ../zdjecia/uslugi/zabudowy-tarasu.jpg
 coverAlt: Zabudowa tarasu bezramowymi szklanymi ścianami przesuwnymi w nowoczesnym domu z tarasem z desek
 keywords: [zabudowa tarasu, szklane ściany przesuwne na taras, zabudowa boczna pergoli, shuttersy, ściany szklane taras]
@@ -22,10 +20,8 @@ features:
 variants:
   - name: Szklane ściany przesuwne
     text: Nowoczesne przeszklenia chroniące przed wiatrem i deszczem. Poprawiają komfort i wizualnie zamykają przestrzeń.
-    priceFrom: 6900
   - name: Shuttersy aluminiowe
     text: Stylowe, poziome żaluzje montowane na ścianach bocznych pergoli lub elewacji. Wersje stałe, uchylne i przesuwne.
-    priceFrom: 7900
 faq:
   - q: Czy zabudowa tarasu szkłem tworzy ogród zimowy?
     a: Nie. Szklane ściany przesuwne nie są ocieplone i nie tworzą ogrodu zimowego – osłaniają przed wiatrem i deszczem, wydłużając sezon korzystania z tarasu. Z promiennikiem ciepła taras jest komfortowy także w chłodniejsze dni.

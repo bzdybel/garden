@@ -8,7 +8,7 @@ coverAlt: Zadaszenie tarasu z mlecznym poliwęglanem na aluminiowej konstrukcji 
 relatedService: zadaszenia-tarasow
 faq:
   - q: Czy poliwęglan żółknie?
-    a: Poliwęglan stosowany w zadaszeniach ma warstwę chroniącą przed UV, która spowalnia starzenie. Szkło nie zmienia koloru w ogóle – jeśli zależy Ci na niezmiennym wyglądzie przez dekady, wybierz szkło.
+    a: Poliwęglan stosowany w zadaszeniach ma warstwę chroniącą przed UV, która spowalnia starzenie. Na poliwęglan dajemy 10 lat gwarancji. Szkło nie zmienia koloru w ogóle – jeśli zależy Ci na niezmiennym wyglądzie przez dekady, wybierz szkło.
   - q: Czy szkło na zadaszeniu jest bezpieczne?
     a: Tak. Stosujemy szkło bezpieczne 4.4.2 – dwie tafle połączone folią. Po stłuczeniu odłamki pozostają na folii i nie spadają na taras.
   - q: Które wypełnienie jest najcichsze w czasie deszczu?
@@ -46,4 +46,4 @@ Lekki, ekonomiczny materiał o **dobrej izolacji termicznej** dzięki komorom po
 - **Taras narażony na grad, dzieci grające w piłkę** – poliwęglan lity.
 - **Ograniczony budżet, taras od południa** – poliwęglan komorowy (rozprasza słońce).
 
-Cenę zadaszenia z każdym wypełnieniem porównasz w [kalkulatorze zadaszeń](/kalkulator/). Na nasłonecznionym tarasie warto pomyśleć też o [markizie dachowej](/uslugi/systemy-zacieniajace/).
+Cenę zadaszenia z poliwęglanem komorowym i ze szkłem porównasz w [kalkulatorze zadaszeń](/kalkulator/). Na nasłonecznionym tarasie warto pomyśleć też o [markizie dachowej](/uslugi/systemy-zacieniajace/).

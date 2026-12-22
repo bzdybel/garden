@@ -4,22 +4,22 @@
 
 - id: r1
   author: PRZYKŁAD – Anna M.
-  city: Konstancin-Jeziorna
+  city: Miasto
   rating: 5
   date: 2026-06-20
   text: Przykładowa opinia – zastąp prawdziwą opinią klienta (np. z Profilu Firmy w Google) przed włączeniem sekcji opinii.
-  project: zadaszenie-smart-szklo-konstancin-jeziorna
+  project: zadaszenie-smart-szklo
 - id: r2
   author: PRZYKŁAD – Piotr K.
-  city: Kraków
+  city: Miasto
   rating: 5
   date: 2026-05-30
   text: Przykładowa opinia – zastąp prawdziwą opinią klienta przed włączeniem sekcji opinii.
-  project: pergola-lamelowa-krakow-zabierzow
+  project: pergola-aluminiowa-przy-basenie
 - id: r3
   author: PRZYKŁAD – Magdalena W.
-  city: Radom
+  city: Miasto
   rating: 5
   date: 2026-04-25
   text: Przykładowa opinia – zastąp prawdziwą opinią klienta przed włączeniem sekcji opinii.
-  project: zadaszenie-tarasu-radom
+  project: zadaszenie-skyline-szklo-mleczne

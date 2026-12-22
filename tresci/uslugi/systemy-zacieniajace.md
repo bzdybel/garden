@@ -5,7 +5,6 @@ seoTitle: Markizy dachowe i rolety na taras – systemy zacieniające
 description: Systemy zacieniające do zadaszeń i pergoli – markiza dachowa Veranda, rolety z tkaniny technicznej i automatyka pogodowa. Chłodny taras w upały. Cała Polska.
 lead: Szklany dach w lipcowe południe potrafi mocno nagrzać taras. Markiza dachowa i rolety z tkaniny technicznej zatrzymują słońce, zanim zrobi się gorąco – a czujniki pogodowe zrobią to za Ciebie.
 order: 4
-priceFrom: 3900
 cover: ../zdjecia/uslugi/systemy-zacieniajace.jpg
 coverAlt: Opuszczone rolety boczne zamykające ściany pergoli aluminiowej z podświetleniem LED – osłona przed słońcem
 keywords: [markiza dachowa, roleta na zadaszenie tarasu, rolety tarasowe, screeny tarasowe, osłony przeciwsłoneczne na taras]
@@ -21,13 +20,10 @@ features:
 variants:
   - name: Markiza dachowa Veranda
     text: Roleta dachowa montowana pod lub nad dachem zadaszenia. Chroni przed słońcem i nagrzewaniem, zapewniając komfort w upały.
-    priceFrom: 6900
   - name: Rolety z tkaniny technicznej
     text: Stylowe rolety przeciwsłoneczne na boki zadaszenia lub pergoli. Redukują nagrzewanie i zapewniają prywatność.
-    priceFrom: 3900
   - name: Automatyka i promienniki ciepła
     text: Czujniki pogodowe, sterowanie z aplikacji i elektryczne promienniki na podczerwień – na ścianę lub w konstrukcję pergoli.
-    priceFrom: 2900
 faq:
   - q: Markiza nad czy pod dachem zadaszenia?
     a: Markiza nad dachem zatrzymuje promienie słoneczne, zanim nagrzeją szkło – jest skuteczniejsza w upały. Wersja pod dachem jest chroniona przed deszczem i wiatrem. Doradzimy wariant po analizie ekspozycji tarasu.

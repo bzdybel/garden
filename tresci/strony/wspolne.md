@@ -13,13 +13,13 @@ process:
     - title: Konsultacja i wstępna wycena
       text: Opowiedz nam o tarasie – przez formularz, telefon lub kalkulator. Na podstawie wymiarów i zdjęć przygotujemy wstępną ofertę.
     - title: Pomiar i projekt
-      text: Umawiamy pomiar, pokazujemy próbki kolorów RAL i wypełnień, dobieramy system do domu i ekspozycji tarasu.
+      text: Umawiamy bezpłatny pomiar i dobieramy system do domu i ekspozycji tarasu.
     - title: Umowa i formalności
-      text: Przesyłamy ofertę ostateczną i umowę. Przygotowujemy rysunki potrzebne w urzędzie, jeśli są wymagane.
+      text: Przesyłamy ofertę ostateczną i umowę, po której wpłacasz 40% zaliczki. Przygotowujemy rysunki potrzebne w urzędzie, jeśli są wymagane.
     - title: Produkcja
-      text: Konstrukcja powstaje z profili produkowanych w Polsce i jest lakierowana proszkowo w wybranym kolorze.
+      text: Konstrukcja powstaje z profili produkowanych w Polsce – standardowo w kolorze antracyt, na zamówienie w innym kolorze RAL.
     - title: Montaż w całej Polsce
-      text: Ekipa przyjeżdża z kompletem elementów w umówionym terminie. Po montażu przekazujemy instrukcję i 5 lat gwarancji.
+      text: Ekipa przyjeżdża z kompletem elementów w umówionym terminie. Po montażu otrzymujesz 5 lat gwarancji na konstrukcję i 3 lata rękojmi na montaż.
 
 # Ciemny baner z zaproszeniem do kontaktu na dole stron (domyślny tekst)
 cta:
