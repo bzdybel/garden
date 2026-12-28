@@ -10,7 +10,7 @@ const firma = (await getEntry('firma', 'firma'))!.data;
 
 export const site = {
   ...firma,
-  // TODO: docelowa domena (musi zgadzać się z `site` w astro.config.mjs)
+  // Domena produkcyjna (musi zgadzać się z `site` w astro.config.mjs)
   url: 'https://www.studiopergoli.pl',
   priceRange: '$$$',
   /** Zasięg usług – siedziba w Radomiu, montaż w całej Polsce */

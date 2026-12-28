@@ -13,10 +13,10 @@ Kolejność = priorytet. Gdzie dane trafiają w kodzie – kolumna „Plik”.
 | 1.3 | Adres siedziby (ulica, kod, miasto) | ⏳ strona pokazuje sam „Radom”, bez mapy. Identyczny jak w Profilu Firmy w Google | `firma.yaml` → `address` |
 | 1.4 | Czy pod adresem przyjmowani są klienci (showroom)? | Po umówieniu można obejrzeć zadaszenie wystawowe w Radomiu; adresu nie podajemy | `firma.yaml` |
 | 1.5 | Główny numer telefonu | ⏳ pusty = numer i przyciski „Zadzwoń” ukryte | `firma.yaml` → `phone` |
-| 1.6 | Adres e-mail do zapytań | ⏳ klient chce `kontakt@studiopergoli.pl`; zmienić, gdy domena i skrzynka będą działać. Do tego czasu `studiopergoli@gmail.com` | `firma.yaml` → `email` |
+| 1.6 | Adres e-mail do zapytań | ✅ `kontakt@studiopergoli.pl` (skrzynka w OVH, sprawdzona 2026-12-28) | `firma.yaml` → `email` |
 | 1.7 | Godziny otwarcia / kontaktu | ✅ pn–pt 8–17, sob–niedz 8–14 | `firma.yaml` → `openingHours` |
 | 1.8 | Rok założenia firmy | Zespół w branży od 2016 (✅ na stronie); rok założenia firmy po rejestracji | `firma.yaml` → `foundingYear` |
-| 1.9 | Domena studiopergoli.pl | ❗ 2026-12-22: brak w rejestrze .pl (RDAP) i w DNS – trzeba ją zarejestrować | `astro.config.mjs`, `firma.yaml` |
+| 1.9 | Domena studiopergoli.pl | ✅ zarejestrowana 2026-12-28 w OVH (ważna do 2027-12-28), DNS w Cloudflare | `wrangler.jsonc`, `astro.config.mjs`, `src/config/site.ts` |
 
 ## 2. Profile i konta (blokuje local SEO)
 
@@ -25,7 +25,7 @@ Kolejność = priorytet. Gdzie dane trafiają w kodzie – kolumna „Plik”.
 | 2.1 | Link do Profilu Firmy w Google (albo zgoda na założenie) | Kategorie, obszar obsługi, zdjęcia – patrz checklista w audycie |
 | 2.2 | Linki do Facebooka, Instagrama, YouTube, Houzz, LinkedIn (jeśli są) | Dziś ukryte – puste linki zostały usunięte |
 | 2.3 | Dostęp do Google Search Console i Bing Webmaster (lub zgoda na założenie) | Zgłoszenie sitemapy po starcie |
-| 2.4 | Klucz Web3Forms (lub inny adres, na który mają przychodzić zapytania z formularza) | `.env` → `PUBLIC_WEB3FORMS_KEY` |
+| 2.4 | Klucz Web3Forms | ✅ ustawiony w Cloudflare (zmienna builda `PUBLIC_WEB3FORMS_KEY`), zapytania trafiają na `kontakt@studiopergoli.pl` |
 | 2.5 | Czy firma jest w katalogach (Panorama Firm, pkt.pl, Oferteo, Fixly, aleo)? Jakie dane tam widnieją? | NAP musi być wszędzie identyczny |
 
 ## 3. Realizacje (najważniejsze dla zaufania i pozycji)

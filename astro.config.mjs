@@ -41,7 +41,7 @@ for (const e of content) if (e.example) noindex.push(e.path);
 const lastmod = new Map(content.flatMap((e) => (e.date ? [[e.path, new Date(e.date).toISOString()]] : [])));
 
 export default defineConfig({
-  // TODO: docelowa domena (musi zgadzać się z site.url w src/config/site.ts)
+  // Domena produkcyjna (musi zgadzać się z site.url w src/config/site.ts)
   site: 'https://www.studiopergoli.pl',
   trailingSlash: 'always',
   build: { format: 'directory', inlineStylesheets: 'always' },

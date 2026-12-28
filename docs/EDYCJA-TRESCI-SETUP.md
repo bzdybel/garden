@@ -8,7 +8,7 @@ Klient edytuje pliki w `tresci/` w przeglądarce, na GitHubie, bez CMS-a. Instru
 klient edytuje plik w tresci/ (github.com)
   └─ Pull Request (osobna gałąź)
        ├─ GitHub Actions „Sprawdź treści” – build + walidacja, błędy po polsku z adnotacją przy linii pliku
-       ├─ Cloudflare Workers Builds – podgląd: https://<gałąź>-studio-pergoli.bartlomiej-zdybel.workers.dev
+       ├─ Cloudflare Workers Builds – podgląd: https://<gałąź>-studio-pergoli.devbz.workers.dev
        └─ merge do main → automatyczny deploy produkcji
 ```
 

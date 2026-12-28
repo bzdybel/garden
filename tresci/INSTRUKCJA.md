@@ -67,7 +67,7 @@ Na stronie Pull Requesta poczekaj 2–4 minuty. Pojawią się dwie rzeczy:
 - ❌ czerwony – w pliku jest błąd. Kliknij „Details” przy „Sprawdź treści” – zobaczysz po polsku, który plik i które pole poprawić. Błędne miejsce jest też zaznaczone w zakładce „Files changed”. Co dalej: [rozdział 8](#8-coś-poszło-nie-tak).
 
 **B. Podgląd strony** – komentarz od „cloudflare-workers-and-pages” z linkiem **„Preview URL”**, np.
-`https://nazwa-galezi-studio-pergoli.bartlomiej-zdybel.workers.dev`
+`https://nazwa-galezi-studio-pergoli.devbz.workers.dev`
 Otwórz link i sprawdź zmianę dokładnie tak, jak będzie wyglądać na stronie (także na telefonie). Podgląd nie jest widoczny w Google.
 
 Chcesz jeszcze coś poprawić w tej samej propozycji? Zakładka **„Files changed”** → przy pliku menu **„…”** → **„Edit file”** → popraw → „Commit changes…” → **„Commit directly to the … branch”** (zostaw gałąź tej propozycji). Sprawdzenie i podgląd odświeżą się same.

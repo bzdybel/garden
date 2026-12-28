@@ -45,7 +45,7 @@ W tekstach można używać zmiennych w nawiasach klamrowych. Strona sama wstawi 
 | `{rok}` | bieżący rok | Cennik 2026 |
 | `{nazwa}` | nazwa firmy z `firma.yaml` | Studio Pergoli |
 | `{telefon}` | telefon z `firma.yaml` (pusty = ukryty) | +48 600 100 200 |
-| `{email}` | e-mail z `firma.yaml` | studiopergoli@gmail.com |
+| `{email}` | e-mail z `firma.yaml` | kontakt@studiopergoli.pl |
 | `{czas-wyceny}` | czas przygotowania wyceny z `firma.yaml` | w ciągu 1 godziny roboczej |
 | `{czas-realizacji}` | czas od zaksięgowania zaliczki do montażu z `firma.yaml` | do 45 dni roboczych |
 | `{dane-firmy}` | nazwa prawna, adres i NIP | Studio Pergoli, Radom |
