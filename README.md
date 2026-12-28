@@ -59,6 +59,9 @@ Konfiguracja wdrożenia jest w `wrangler.jsonc` (katalog `dist`, strona 404, uko
 | Deploy command | `npx wrangler deploy` |
 | Zmienne środowiskowe (build) | `PUBLIC_WEB3FORMS_KEY` (klucz formularza) |
 
+Po wdrożeniu większych zmian `npm run indexnow` zgłasza strony do Binga (klucz: `public/<klucz>.txt`).
+Nagłówek CSP w `public/_headers` dopuszcza tylko Web3Forms i Mapy Google – każdą nową usługę zewnętrzną trzeba tam dopisać.
+
 Pole `name` w `wrangler.jsonc` musi zgadzać się z nazwą Workera w panelu Cloudflare.
 Wersję Node wskazuje plik `.node-version`. `public/_headers` ustawia nagłówki bezpieczeństwa i cache,
 a adresom `*.workers.dev` i `*.pages.dev` dodaje `X-Robots-Tag: noindex` – indeksowana ma być tylko docelowa domena.

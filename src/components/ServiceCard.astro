@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { Picture } from 'astro:assets';
 import type { CollectionEntry } from 'astro:content';
 import Icon from './Icon.astro';
 import { formatPrice } from '../lib/labels';
@@ -22,11 +22,14 @@ const { data } = service;
   data-reveal
   style={`--reveal-delay:${delay}`}
 >
-  <Image
+  <!-- AVIF: zdjęcia kafli o połowę lżejsze niż w WebP -->
+  <Picture
     src={data.cover}
     alt={data.coverAlt}
+    formats={['avif']}
+    fallbackFormat="webp"
     widths={[480, 720, 960, 1280]}
-    sizes={large ? '(min-width: 1024px) 60vw, 100vw' : '(min-width: 1024px) 40vw, 100vw'}
+    sizes={large ? '(min-width: 1024px) 60vw, calc(100vw - 2rem)' : '(min-width: 1024px) 40vw, calc(100vw - 2rem)'}
     class="absolute inset-0 -z-10 size-full object-cover transition duration-1000 ease-out group-hover:scale-105"
   />
   <div class="absolute inset-0 -z-10 bg-gradient-to-t from-black/85 via-black/30 to-black/0"></div>
