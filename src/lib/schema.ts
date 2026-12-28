@@ -15,7 +15,8 @@ export function businessSchema() {
     '@type': 'HomeAndConstructionBusiness',
     '@id': businessId,
     name: site.name,
-    legalName: site.legalName,
+    // Nazwa prawna dopiero z NIP-em – wcześniej w firma.yaml jest sama marka, a nie zarejestrowana firma
+    ...(site.nip ? { legalName: site.legalName } : {}),
     description: site.description,
     url: site.url,
     ...(site.phone ? { telephone: site.phone } : {}),

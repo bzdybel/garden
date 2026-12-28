@@ -2,13 +2,15 @@
 import { site } from '../config/site';
 ---
 
-<!-- Znak: belka dachu na dwóch słupach (złoto). Tekst dziedziczy kolor – działa na jasnym i ciemnym tle -->
-<a href="/" class="group flex items-center gap-3" aria-label={`${site.name} – strona główna`}>
-  <svg viewBox="0 0 40 40" class="size-8 shrink-0 text-gold" aria-hidden="true">
+<!-- Znak: belka dachu na dwóch słupach (złoto). Tekst dziedziczy kolor. Złoto: domyślnie --gold-deep (jasne tło),
+     na ciemnym tle rodzic ustawia --logo-accent na --color-gold (Header, Footer) -->
+<a href="/" class="group flex items-center gap-3">
+  <svg viewBox="0 0 40 40" class="size-8 shrink-0 text-(--logo-accent,var(--color-gold-deep))" aria-hidden="true">
     <path d="M5 13h30M11 13v21M29 13v21" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="square"></path>
   </svg>
   <span class="flex items-baseline gap-1.5 leading-none whitespace-nowrap">
-    <span class="text-[13px] font-semibold tracking-[0.22em] uppercase">Studio</span>
-    <span class="font-display text-[1.45rem] text-gold italic">Pergoli</span>
+    <span class="sr-only">{site.name} – strona główna</span>
+    <span class="text-[13px] font-semibold tracking-[0.22em] uppercase" aria-hidden="true">Studio</span>
+    <span aria-hidden="true" class="font-display text-[1.45rem] text-(--logo-accent,var(--color-gold-deep)) italic">Pergoli</span>
   </span>
 </a>

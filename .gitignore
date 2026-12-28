@@ -28,3 +28,6 @@ Katalog.pdf
 
 # wybór zdjęć z materiałów źródłowych (kopie robocze)
 selected-for-website/
+
+# lokalny stan Wranglera
+.wrangler/
