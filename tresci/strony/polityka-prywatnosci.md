@@ -1,6 +1,6 @@
 ---
 # STRONA „POLITYKA PRYWATNOŚCI” – https://www.studiopergoli.pl/polityka-prywatnosci/
-# Treść jest POD kreskami „---”. {dane-firmy} i {email} uzupełniają się same z tresci/firma.yaml.
+# Treść jest POD kreskami „---”. {email} uzupełnia się sam z tresci/firma.yaml. Dane spółki w pkt 1 są wpisane ręcznie i celowo tylko tutaj.
 # TODO: przed publikacją uzupełnić administratora (firma musi być zarejestrowana: nazwa, adres, NIP w firma.yaml)
 # i potwierdzić, że zapytania przechodzą przez Web3Forms (pkt 4 i 5)
 
@@ -9,9 +9,9 @@ description: 'Polityka prywatności serwisu Studio Pergoli: kto przetwarza dane 
 title: Polityka prywatności
 ---
 
-## 1. Administrator danych
+## 1. Administrator danych i dane firmy
 
-Administratorem danych osobowych jest {dane-firmy}. Kontakt w sprawie danych: [{email}](mailto:{email}).
+Stronę Studio Pergoli prowadzi i jest administratorem danych osobowych PLASTIPRO sp. z o.o. z siedzibą w Radomiu, ul. Biznesowa 19, 26-612 Radom, NIP 7963035763, KRS 0001159680 (Sąd Rejonowy Lublin-Wschód w Lublinie z siedzibą w Świdniku, VI Wydział Gospodarczy Krajowego Rejestru Sądowego), kapitał zakładowy 5000 zł. Kontakt: [{email}](mailto:{email}).
 
 ## 2. Jakie dane przetwarzamy
 
