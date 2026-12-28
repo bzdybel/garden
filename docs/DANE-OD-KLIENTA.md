@@ -75,7 +75,7 @@ Docelowo minimum 10–15. Dla każdej:
 ## 7. Teksty do weryfikacji przez klienta lub specjalistę
 
 - [x] Artykuł „Czy zadaszenie tarasu wymaga pozwolenia” – progi sprawdzone w tekście ustawy (Dz.U. 2025 poz. 1847)
-- [ ] Polityka prywatności – weryfikacja przez prawnika – treść przygotowana; ❗ brakuje administratora danych (zarejestrowana firma)
+- [ ] Polityka prywatności – weryfikacja przez prawnika – treść przygotowana; administrator danych: PLASTIPRO sp. z o.o. (2026-12-28, dane spółki celowo tylko w polityce)
 - [x] Opisy miast – bez dzielnic i bez sugerowania prac, których nie było
 - [x] Lista miast – rozszerzona do 17 (co najmniej jedno w każdym województwie)
 

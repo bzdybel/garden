@@ -64,7 +64,7 @@ const [defW, defD] = [widths[0], depths[0]];
           {
             widths.map((w) => (
               <label class={chip}>
-                <input type="radio" name="Szerokość (mm)" value={w} checked={w === defW} class="sr-only" data-width />
+                <input type="radio" name="Szerokosc (mm)" value={w} checked={w === defW} class="sr-only" data-width />
                 {fmt(w)}
               </label>
             ))
@@ -81,7 +81,7 @@ const [defW, defD] = [widths[0], depths[0]];
           {
             depths.map((d) => (
               <label class={chip}>
-                <input type="radio" name="Głębokość (mm)" value={d} checked={d === defD} class="sr-only" data-depth />
+                <input type="radio" name="Glebokosc (mm)" value={d} checked={d === defD} class="sr-only" data-depth />
                 {fmt(d)}
               </label>
             ))
@@ -131,7 +131,7 @@ const [defW, defD] = [widths[0], depths[0]];
           <span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu kontaktu telefonicznego i mailowego w sprawie oferty. *</span>
         </label>
         <label class="flex items-start gap-3 text-xs leading-relaxed text-muted">
-          <input type="checkbox" name="Polityka prywatności" value="zaakceptowana" class="mt-0.5 size-4 shrink-0 accent-gold-deep" data-consent />
+          <input type="checkbox" name="Polityka prywatnosci" value="zaakceptowana" class="mt-0.5 size-4 shrink-0 accent-gold-deep" data-consent />
           <span>
             Zapoznałem/am się z <a href="/polityka-prywatnosci/" class="underline">polityką prywatności</a> i akceptuję jej warunki. *
           </span>
@@ -226,8 +226,8 @@ const [defW, defD] = [widths[0], depths[0]];
       const data = new FormData(form);
       return {
         material: String(data.get('Pokrycie')),
-        width: String(data.get('Szerokość (mm)')),
-        depth: String(data.get('Głębokość (mm)')),
+        width: String(data.get('Szerokosc (mm)')),
+        depth: String(data.get('Glebokosc (mm)')),
       };
     };
 
@@ -276,8 +276,8 @@ const [defW, defD] = [widths[0], depths[0]];
           if (input) input.checked = true;
         };
         pick('Pokrycie', saved.material);
-        pick('Szerokość (mm)', saved.width);
-        pick('Głębokość (mm)', saved.depth);
+        pick('Szerokosc (mm)', saved.width);
+        pick('Glebokosc (mm)', saved.depth);
       } catch {}
     }
 
