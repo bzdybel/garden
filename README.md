@@ -41,7 +41,7 @@ Zasada: tekst widoczny na stronie należy do `tresci/`, a nie do plików `.astro
 
 ## ⚠️ Przed publikacją
 - Zdjęcia w `tresci/zdjecia` pochodzą z prawdziwych montaży (bez stocków i wizualizacji). **Nie uruchamiaj** `generate-placeholders.mjs --force` – nadpisze zdjęcia.
-- Domena `studiopergoli.pl` – potwierdzić rejestrację; dane firmy (adres, NIP, telefon) w `tresci/firma.yaml` są przykładowe. Lista danych do zebrania: [`docs/DANE-OD-KLIENTA.md`](docs/DANE-OD-KLIENTA.md).
+- Dane firmy w `tresci/firma.yaml`: brakuje nazwy prawnej, NIP i telefonu (puste pola są ukryte na stronie). Lista danych do zebrania: [`docs/DANE-OD-KLIENTA.md`](docs/DANE-OD-KLIENTA.md).
 - **Realizacje w `tresci/realizacje/` i opinie są przykładowe** (`example: true` / „PRZYKŁAD”) – zastąp prawdziwymi.
 - Ceny w usługach, cenniku, kalkulatorze i artykule o cenach są poglądowe.
 - Dane firmy, ceny, statystyki, **oceny i opinie są przykładowe** – publikowanie zmyślonych opinii/ocen (także w schema.org)

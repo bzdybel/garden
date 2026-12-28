@@ -8,6 +8,11 @@
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   },
+  // Domena produkcyjna. Rekord DNS i certyfikat zakłada Cloudflare; strefa studiopergoli.pl musi być aktywna na tym koncie.
+  // Adres bez www przekierowuje reguła Redirect Rules w panelu Cloudflare.
+  "routes": [{ "pattern": "www.studiopergoli.pl", "custom_domain": true }],
+  // Przy ustawionych "routes" Wrangler domyślnie wyłącza *.workers.dev, a z nim podglądy gałęzi – te zostają (INSTRUKCJA.md).
+  "preview_urls": true,
   // Wymagane przez `wrangler preview`, którym Cloudflare buduje podglądy gałęzi innych niż produkcyjna.
   // Pusty blok wystarczy – assets i compatibility_date są dziedziczone z najwyższego poziomu.
   "previews": {}

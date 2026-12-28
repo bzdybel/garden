@@ -15,8 +15,7 @@ foundingYear:
 
 # TODO: telefon – klient ma go podać. Pusty = przyciski „Zadzwoń” i numer są ukryte na całej stronie
 phone: ''
-# TODO: klient chce kontakt@studiopergoli.pl – zmienić dopiero, gdy domena i skrzynka będą działać (inaczej maile przepadną)
-email: studiopergoli@gmail.com
+email: kontakt@studiopergoli.pl
 
 # Czasy, które obiecujemy klientom – wstawiają się w tekstach jako {czas-wyceny} i {czas-realizacji}.
 # Wpisz je tak, by pasowały do zdania „Wstępną wycenę przygotujemy …” / „Montaż … od zaksięgowania zaliczki”.
