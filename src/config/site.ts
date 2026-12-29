@@ -21,6 +21,12 @@ export const site = {
     endpoint: 'https://api.web3forms.com/submit',
     accessKey: import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '',
   },
+
+  // Statystyki Umami (własna instancja, bez cookies). Identyfikator jest jawny – widać go w kodzie strony.
+  umami: {
+    src: 'https://stats.studiopergoli.pl/script.js',
+    websiteId: '18d9d6b5-2a0c-4e84-8c3c-5670a1d689cd',
+  },
 };
 
 /** Profile społecznościowe z uzupełnionym adresem */

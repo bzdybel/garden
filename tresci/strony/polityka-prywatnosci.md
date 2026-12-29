@@ -17,16 +17,19 @@ Stronę Studio Pergoli prowadzi i jest administratorem danych osobowych PLASTIPR
 
 Dane podane w formularzu wyceny lub kalkulatorze: imię i nazwisko, telefon, adres e-mail, miejscowość, wybrane wymiary i treść wiadomości.
 
+Dane statystyczne o wizytach: odwiedzane podstrony, strona, z której nastąpiło wejście, typ urządzenia, przeglądarka, system, język, przybliżona lokalizacja oraz informacja o wysłaniu formularza (bez jego treści). Adres IP służy tylko do ustalenia przybliżonej lokalizacji i odróżnienia wizyt; nie zapisujemy go w statystykach.
+
 ## 3. Cel i podstawa prawna
 
 - przygotowanie wyceny i kontakt w sprawie zapytania – art. 6 ust. 1 lit. b RODO (działania przed zawarciem umowy),
+- statystyki odwiedzin, które pomagają ulepszać stronę – art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes administratora),
 - obrona przed roszczeniami i bezpieczeństwo strony – art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes administratora).
 
 Podanie danych jest dobrowolne, ale bez nich nie przygotujemy wyceny.
 
 ## 4. Odbiorcy danych
 
-Dane mogą otrzymać podmioty, które pomagają nam prowadzić stronę i realizować zlecenia: dostawca hostingu (Cloudflare), dostawca formularzy (Web3Forms), dostawca poczty oraz współpracujący z nami projektanci, producent konstrukcji i ekipy montażowe – tylko w zakresie potrzebnym do wyceny i realizacji.
+Dane mogą otrzymać podmioty, które pomagają nam prowadzić stronę i realizować zlecenia: dostawca hostingu (Cloudflare), dostawca serwera statystyk (OVH), dostawca formularzy (Web3Forms), dostawca poczty oraz współpracujący z nami projektanci, producent konstrukcji i ekipy montażowe – tylko w zakresie potrzebnym do wyceny i realizacji.
 
 ## 5. Przekazywanie danych poza EOG
 
@@ -44,4 +47,4 @@ Nie podejmujemy wobec Ciebie zautomatyzowanych decyzji i nie profilujemy danych 
 
 ## 8. Pliki cookies
 
-Strona nie używa cookies marketingowych ani analitycznych. Kalkulator zapamiętuje wybrane wymiary tylko w Twojej przeglądarce. Jeśli na stronie kontaktowej jest mapa Google, ładuje się dopiero po kliknięciu.
+Strona nie używa cookies marketingowych ani analitycznych. Statystyki odwiedzin prowadzimy we własnym narzędziu (Umami), które nie zapisuje plików cookies. Kalkulator zapamiętuje wybrane wymiary tylko w Twojej przeglądarce. Jeśli na stronie kontaktowej jest mapa Google, ładuje się dopiero po kliknięciu.

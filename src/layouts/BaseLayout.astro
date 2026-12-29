@@ -4,6 +4,7 @@ import { Font } from 'astro:assets';
 import Seo, { type Props as SeoProps } from '../components/Seo.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import { site } from '../config/site';
 import { breadcrumbSchema, businessSchema, graph, websiteSchema, type Crumb } from '../lib/schema';
 
 interface Props extends Omit<SeoProps, 'jsonLd'> {
@@ -37,6 +38,8 @@ const jsonLd = graph(businessSchema(), websiteSchema(), ...(allCrumbs.length ? [
     <meta name="theme-color" content="#121110" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <Seo {...seo} jsonLd={jsonLd} />
+    <!-- data-domains: liczymy tylko domenę produkcyjną, bez localhost i podglądów *.workers.dev -->
+    <script is:inline defer src={site.umami.src} data-website-id={site.umami.websiteId} data-domains={new URL(site.url).hostname}></script>
     <slot name="head" />
   </head>
   <body class="flex min-h-dvh flex-col pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0">

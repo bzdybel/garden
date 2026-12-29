@@ -89,7 +89,7 @@ const field =
         body: new FormData(form),
       });
       if (!res.ok) throw new Error(String(res.status));
-      window.dataLayer?.push({ event: 'generate_lead', form: 'wycena' });
+      window.umami?.track('wyslany-formularz', { formularz: 'wycena' });
       window.location.href = '/dziekujemy/';
     } catch {
       status!.textContent = `Nie udało się wysłać formularza. Spróbuj ponownie albo skontaktuj się bezpośrednio: ${form.dataset.fallback}.`;
@@ -99,10 +99,4 @@ const field =
       button.textContent = 'Wyślij zapytanie';
     }
   });
-
-  declare global {
-    interface Window {
-      dataLayer?: object[];
-    }
-  }
 </script>
