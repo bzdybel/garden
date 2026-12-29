@@ -81,6 +81,6 @@ Szybka, nowoczesna strona-wizytówka, której głównym zadaniem jest **pozyskiw
 ## Etapy
 1. **Fundament** (ten commit): struktura, design system, komponenty SEO, wszystkie podstrony, przykładowe treści
 2. Zdjęcia + nazwa firmy + dane kontaktowe → podmiana w `tresci/firma.yaml` i `tresci/zdjecia`
-3. Podpięcie formularza (klucz Web3Forms w `.env`) + analityka (GA4/Plausible przez consent)
+3. Podpięcie formularza (klucz Web3Forms w `.env`) + analityka (Umami, bez cookies)
 4. Deploy, domena, Search Console, Profil Firmy w Google
 5. Ciągłe: realizacje, poradnik, opinie, monitoring pozycji

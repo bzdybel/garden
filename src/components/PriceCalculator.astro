@@ -343,7 +343,7 @@ const [defW, defD] = [widths[0], depths[0]];
         body.set('Pokrycie', prices[selection().material]?.label ?? '');
         const res = await fetch(form.action, { method: 'POST', headers: { Accept: 'application/json' }, body });
         if (!res.ok) throw new Error(String(res.status));
-        window.dataLayer?.push({ event: 'generate_lead', form: 'kalkulator', value: price, currency: 'PLN' });
+        window.umami?.track('wyslany-formularz', { formularz: 'kalkulator' });
         sent = true;
         showStatus(`Dziękujemy! Oddzwonimy ${form.dataset.quoteTime}, żeby potwierdzić wycenę.`, true);
         resetBtn.classList.remove('hidden');

@@ -60,7 +60,11 @@ Konfiguracja wdrożenia jest w `wrangler.jsonc` (katalog `dist`, strona 404, uko
 | Zmienne środowiskowe (build) | `PUBLIC_WEB3FORMS_KEY` (klucz formularza) |
 
 Po wdrożeniu większych zmian `npm run indexnow` zgłasza strony do Binga (klucz: `public/<klucz>.txt`).
-Nagłówek CSP w `public/_headers` dopuszcza tylko Web3Forms i Mapy Google – każdą nową usługę zewnętrzną trzeba tam dopisać.
+Nagłówek CSP w `public/_headers` dopuszcza tylko Web3Forms, Mapy Google i statystyki (stats.studiopergoli.pl) – każdą nową usługę zewnętrzną trzeba tam dopisać.
+
+### Statystyki
+Umami pod https://stats.studiopergoli.pl (własny serwer, Cloudflare Tunnel, bez cookies). Adres skryptu i identyfikator: `src/config/site.ts`.
+Liczona jest tylko domena produkcyjna. Wysłanie formularza wyceny lub kalkulatora to zdarzenie `wyslany-formularz`.
 
 Pole `name` w `wrangler.jsonc` musi zgadzać się z nazwą Workera w panelu Cloudflare.
 Wersję Node wskazuje plik `.node-version`. `public/_headers` ustawia nagłówki bezpieczeństwa i cache,
